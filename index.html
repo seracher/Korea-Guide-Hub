@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea Travel Cheat Sheet — Free Practical Guide</title>
+<meta name="description" content="Free practical guide for visitors to Korea: eSIM without a Korean phone number, payments and tax refund, maps and AREX, reservations and K-beauty, hotels and emergency numbers. English / 日本語 / 中文.">
+<meta name="theme-color" content="#141b2d">
+<style>
+  :root{
+    --ink:#141b2d;
+    --muted:#586179;
+    --bg:#f5f2ec;
+    --card:#ffffff;
+    --line:#e3ded3;
+    --accent:#c8372d;
+    --accent-dark:#a3261e;
+    --blue:#1f4f8f;
+    --blue-soft:#e9f1fb;
+    --amber:#fff5d9;
+    --amber-line:#ecd48a;
+    --green:#17684f;
+    --green-soft:#e7f4ef;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(20,27,45,.07);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Noto Sans JP","Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.65;
+    font-size:16px;
+    overflow-wrap:break-word;
+    -webkit-text-size-adjust:100%;
+  }
+  img{max-width:100%}
+  a{color:var(--blue)}
+  .wrap{width:min(1080px,calc(100% - 32px));margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 14px;border-radius:8px;z-index:100}
+  .skip:focus{left:12px;top:12px}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,242,236,.88);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:.02em}
+  .brand-mark{
+    display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,#c8372d,#8f1c16);color:#fff;font-size:13px;font-weight:800;letter-spacing:.04em;
+  }
+  .brand-name{font-size:.98rem}
+  .lang-switch{display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+  .lang-switch button{
+    appearance:none;border:0;background:transparent;color:var(--muted);
+    font:inherit;font-size:.86rem;font-weight:700;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;
+  }
+  .lang-switch button:hover{color:var(--ink)}
+  .lang-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .lang-switch button:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+
+  /* Disclosure */
+  .disclosure{
+    display:flex;gap:10px;align-items:flex-start;
+    margin:14px 0 0;padding:11px 14px;
+    background:#fff;border:1px dashed #c9bfa9;border-radius:12px;
+    font-size:.86rem;color:var(--muted);
+  }
+  .disclosure strong{color:var(--ink)}
+  .disclosure-icon{
+    flex:0 0 auto;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;
+    background:var(--amber);border:1px solid var(--amber-line);color:#7a5a00;font-weight:800;font-size:.75rem;font-style:normal;margin-top:2px;
+  }
+  .disclosure p{margin:0}
+
+  /* Hero */
+  .hero{padding:44px 0 22px}
+  .kicker{margin:0 0 10px;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+  .hero h1{margin:0;font-size:clamp(2rem,5.2vw,3.35rem);line-height:1.14;letter-spacing:-.02em;font-weight:850;max-width:20ch}
+  .lede{margin:18px 0 0;font-size:clamp(1rem,1.9vw,1.17rem);color:var(--muted);max-width:62ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    padding:11px 18px;border-radius:999px;font-weight:750;font-size:.95rem;text-decoration:none;border:1px solid transparent;transition:transform .12s ease;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .fact-strip{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;
+    list-style:none;margin:30px 0 0;padding:0;
+  }
+  .fact-strip li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+  .fact-strip strong{font-size:1.12rem;letter-spacing:.01em}
+  .fact-strip span{font-size:.8rem;color:var(--muted)}
+
+  /* Sections */
+  section[id],#helplines{scroll-margin-top:84px}
+  .block{padding:34px 0 8px}
+  .sec-head{margin:0 0 16px}
+  .eyebrow{margin:0 0 6px;font-size:.76rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+  .sec-head h2{margin:0;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.22;letter-spacing:-.015em}
+  .sec-sub{margin:8px 0 0;color:var(--muted);max-width:66ch}
+
+  /* Problem grid */
+  .problem-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .problem-grid li > a{
+    display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 18px 16px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease;
+  }
+  .problem-grid li > a:hover{transform:translateY(-2px);border-color:#c9bfa9}
+  .problem-top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .problem-emoji{font-size:1.5rem;line-height:1}
+  .problem-num{margin-left:auto;font-weight:850;color:#b6ad9c;font-size:.95rem;letter-spacing:.04em}
+  .problem-grid h3{margin:0 0 6px;font-size:1.06rem;line-height:1.35}
+  .problem-grid p{margin:0;color:var(--muted);font-size:.9rem}
+  .problem-go{display:inline-block;margin-top:10px;font-size:.86rem;font-weight:800;color:var(--accent)}
+
+  /* Guide cards */
+  .guide{
+    background:var(--card);border:1px solid var(--line);border-radius:26px;
+    padding:clamp(20px,4vw,40px);margin:22px auto 0;box-shadow:var(--shadow);
+  }
+  .guide-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+  .guide-num{
+    flex:0 0 auto;display:inline-grid;place-items:center;min-width:52px;height:52px;border-radius:16px;
+    background:var(--ink);color:#fff;font-weight:850;font-size:1.05rem;letter-spacing:.02em;
+  }
+  .guide-head h2{margin:0;font-size:clamp(1.45rem,3vw,2rem);line-height:1.22;letter-spacing:-.015em}
+  .guide-head .sec-sub{margin-top:6px}
+  .answer{
+    display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;
+    background:var(--green-soft);border:1px solid #bfe0d2;border-radius:14px;padding:13px 16px;margin:0 0 22px;
+  }
+  .answer strong{flex:0 0 auto;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--green);padding-top:2px}
+  .answer p{margin:0;flex:1 1 260px}
+  .guide h3{margin:26px 0 10px;font-size:1.12rem;line-height:1.35}
+  .guide p{margin:0 0 12px}
+  .guide p.small{font-size:.84rem;color:var(--muted)}
+  .list{margin:0 0 8px;padding-left:0;list-style:none;display:grid;gap:9px}
+  .list li{position:relative;padding-left:26px}
+  .list li::before{
+    content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;
+    background:var(--accent);
+  }
+  ol.steps{counter-reset:step;list-style:none;margin:0 0 8px;padding:0;display:grid;gap:10px}
+  ol.steps li{counter-increment:step;position:relative;padding-left:40px}
+  ol.steps li::before{
+    content:counter(step);position:absolute;left:0;top:.05em;width:26px;height:26px;border-radius:50%;
+    display:grid;place-items:center;background:var(--blue-soft);color:var(--blue);font-weight:800;font-size:.82rem;
+  }
+  .table-wrap{overflow-x:auto;margin:4px 0 14px;border:1px solid var(--line);border-radius:14px;background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+  th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+  tr:last-child td{border-bottom:0}
+  th{background:#faf8f3;font-size:.8rem;letter-spacing:.03em;text-transform:uppercase;color:var(--muted)}
+  tbody tr:nth-child(even) td{background:#fcfbf8}
+  td strong{font-weight:700}
+  .tip{
+    display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;
+    background:var(--amber);border:1px solid var(--amber-line);border-radius:14px;padding:12px 16px;margin:14px 0 6px;
+  }
+  .tip strong{flex:0 0 auto;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:#7a5a00;padding-top:2px}
+  .tip p{margin:0;flex:1 1 260px}
+  .cta-card{
+    margin-top:22px;padding:18px 20px;border-radius:16px;
+    background:linear-gradient(135deg,#141b2d 0%,#243354 100%);color:#fff;
+    display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  }
+  .cta-card[hidden]{display:none}
+  .cta-card h3{margin:2px 0 4px;font-size:1.08rem;color:#fff}
+  .cta-card p{margin:0;color:#c8d2e6;font-size:.9rem;max-width:56ch}
+  .cta-kicker{margin:0;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#f3b3ad}
+  .cta-card .btn{flex:0 0 auto}
+  .cta-card .btn-primary{background:#fff;color:var(--ink)}
+  .cta-card .btn-primary:hover{background:#f1ede4}
+
+  /* Footer */
+  .site-footer{margin-top:46px;border-top:1px solid var(--line);background:#ece8de;padding:28px 0 34px;font-size:.88rem;color:var(--muted)}
+  .footer-disc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:18px}
+  .footer-disc strong{color:var(--ink)}
+  .footer-cols{display:grid;grid-template-columns:1.1fr 1fr;gap:22px}
+  .site-footer h3{margin:0 0 8px;font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .footer-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:16px;border-top:1px solid #d5cfc1}
+  .site-footer a{color:var(--blue)}
+
+  @media (max-width:720px){
+    .fact-strip{grid-template-columns:1fr}
+    .footer-cols{grid-template-columns:1fr}
+    .guide-head{flex-direction:column;gap:10px}
+    .guide-num{height:44px;min-width:44px;border-radius:12px}
+    .cta-card{align-items:flex-start}
+    .cta-card .btn{width:100%}
+    table{min-width:460px}
+    .brand-name{font-size:.9rem}
+    .lang-switch button{padding:6px 9px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn,.problem-grid li > a{transition:none}
+  }
+  @media print{
+    .site-header{position:static}
+    .lang-switch{display:none}
+    body{background:#fff}
+    .guide,.problem-grid li > a{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">KR</span>
+      <span class="brand-name" data-i18n="brand.name">KOREA CHEAT SHEET</span>
+    </a>
+    <nav class="lang-switch" aria-label="Language / 言語 / 语言">
+      <button type="button" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" data-lang-btn="ja" aria-pressed="false" lang="ja">日本語</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false" lang="zh-CN">中文</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside class="disclosure" role="note">
+    <span class="disclosure-icon" aria-hidden="true">i</span>
+    <p><strong data-i18n="disc.title">Affiliate disclosure</strong> — <span data-i18n="disc.body">This page contains affiliate links. If you book or buy through them, we may earn a small commission at no extra cost to you — it never changes the price you pay. We only recommend services we think are genuinely useful for visitors. This is a free guide; no sign-up is required.</span></p>
+  </aside>
+</div>
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero wrap" id="top">
+    <p class="kicker" data-i18n="hero.kicker">FREE PRACTICAL GUIDE · FACT-CHECKED DECEMBER 2026</p>
+    <h1 data-i18n="hero.title">Korea without a Korean phone number, card, or local bank account.</h1>
+    <p class="lede" data-i18n="hero.lede">Five real problems every visitor hits — connectivity, payment, maps, reservations and emergencies — each with the exact step-by-step fix that locals and experienced travelers use.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#problems" data-i18n="hero.cta1">Jump to the 5 fixes</a>
+      <a class="btn btn-ghost" href="#helplines" data-i18n="hero.cta2">Emergency numbers</a>
+    </div>
+    <ul class="fact-strip">
+      <li><strong>1330</strong><span data-i18n="hero.fact1">Travel hotline · 24/7</span></li>
+      <li><strong>112 / 119</strong><span data-i18n="hero.fact2">Police / Fire &amp; Ambulance</span></li>
+      <li><strong>KRW</strong><span data-i18n="hero.fact3">Card-first · cash as backup</span></li>
+    </ul>
+  </section>
+
+  <!-- ===================== PROBLEM GRID ===================== -->
+  <section class="block wrap" id="problems">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="problems.eyebrow">START HERE</p>
+      <h2 data-i18n="problems.title">5 problems, 5 fixes</h2>
+      <p class="sec-sub" data-i18n="problems.sub">Tap a card to read the short version, plus the exact apps, rules and prices.</p>
+    </div>
+    <ol class="problem-grid">
+      <li>
+        <a href="#esim">
+          <span class="problem-top"><span class="problem-emoji" aria-hidden="true">📱</span><span class="problem-num">01</span></span>
+          <h3 data-i18n="problems.p1t">eSIM &amp; surviving without a Korean phone number</h3>
+          <p data-i18n="problems.p1d">Get online the minute you land, and sidestep local sign-ups that ask for a Korean number.</p>
+          <span class="problem-go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="#pay">
+          <span class="problem-top"><span class="problem-emoji" aria-hidden="true">💳</span><span class="problem-num">02</span></span>
+          <h3 data-i18n="problems.p2t">Payments &amp; tax refund</h3>
+          <p data-i18n="problems.p2d">WOWPASS, overseas cards on the subway, and how to actually get your VAT back.</p>
+          <span class="problem-go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="#maps">
+          <span class="problem-top"><span class="problem-emoji" aria-hidden="true">🗺️</span><span class="problem-num">03</span></span>
+          <h3 data-i18n="problems.p3t">Maps &amp; getting around</h3>
+          <p data-i18n="problems.p3d">Why Google Maps isn't enough in Korea, and the fastest way in from Incheon Airport.</p>
+          <span class="problem-go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="#book">
+          <span class="problem-top"><span class="problem-emoji" aria-hidden="true">🎫</span><span class="problem-num">04</span></span>
+          <h3 data-i18n="problems.p4t">Reservations &amp; K-beauty experiences</h3>
+          <p data-i18n="problems.p4d">Book salons, hanbok, photo studios and tickets without a Korean phone number.</p>
+          <span class="problem-go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="#stay">
+          <span class="problem-top"><span class="problem-emoji" aria-hidden="true">🏨</span><span class="problem-num">05</span></span>
+          <h3 data-i18n="problems.p5t">Accommodation &amp; emergency contacts</h3>
+          <p data-i18n="problems.p5d">Pick a foreigner-friendly hotel and keep the right numbers on speed dial.</p>
+          <span class="problem-go" aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+
+  <!--
+    ============================================================================
+    AFFILIATE LINK SLOTS — replace the five href values below when your partner
+    links arrive, and keep target="_blank" rel="sponsored noopener".
+      {{AFFILIATE_ESIM}}       [PENDING] eSIM (e.g. Klook eSIM, Airalo, Saily)
+      {{AFFILIATE_PASS}}       [PENDING] transport / attraction pass (Creatrip, Klook, WOWPASS)
+      AREX (filled 2026-12-23) Trip.com Airport Transfers — Allianceid=11789947 SID=338792028 trip_sub1=guidehub_arex
+      EXPERIENCE (filled 2026-12-21) Creatrip — utm_source=AFF-yukpmgt
+      HOTEL (filled 2026-12-23) Trip.com Hotels — Allianceid=11789947 SID=338792028 trip_sub1=guidehub_hotel
+    Each slot is marked with data-affiliate-slot="..." for quick find & replace.
+    ============================================================================
+  -->
+
+  <!-- ===================== 01 eSIM ===================== -->
+  <section class="guide wrap" id="esim">
+    <header class="guide-head">
+      <span class="guide-num" aria-hidden="true">01</span>
+      <div>
+        <p class="eyebrow" data-i18n="esim.eyebrow">01 · CONNECTIVITY</p>
+        <h2 data-i18n="esim.title">eSIM &amp; surviving without a Korean phone number</h2>
+        <p class="sec-sub" data-i18n="esim.sub">You almost never need a Korean phone number as a visitor. You do need data from the moment you land.</p>
+      </div>
+    </header>
+
+    <div class="answer">
+      <strong data-i18n="esim.ansLabel">Quick answer</strong>
+      <p data-i18n="esim.ans">Buy a data-only travel eSIM before you fly and install it at home. Keep your home SIM active for bank SMS codes. For local bookings that demand a Korean number, use a global booking platform, your hotel desk, or the 24/7 interpreting line 1330.</p>
+    </div>
+
+    <h3 data-i18n="esim.h1">Before you fly — 5-minute checklist</h3>
+    <ol class="steps">
+      <li data-i18n="esim.step1">Check your phone is carrier-unlocked and eSIM-ready (Settings → Cellular / Mobile Service → Add eSIM).</li>
+      <li data-i18n="esim.step2">Buy a Korea data-only eSIM and install it while you still have home Wi-Fi — installation needs an internet connection.</li>
+      <li data-i18n="esim.step3">On landing, turn on the travel eSIM and its data roaming; switch off data roaming on your home line.</li>
+      <li data-i18n="esim.step4">Keep your home SIM (or a second physical SIM) available for one-time SMS codes from your bank.</li>
+      <li data-i18n="esim.step5">Download before you land: Naver Map, KakaoMap, Papago (translator), and screenshot every booking voucher.</li>
+    </ol>
+
+    <h3 data-i18n="esim.h2">When something asks for a Korean phone number</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th data-i18n="esim.th1">Situation</th><th data-i18n="esim.th2">What to do instead</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-i18n="esim.r1a">Restaurant queues, local apps, food delivery</td><td data-i18n="esim.r1b">Ask your hotel front desk to call or order; use walk-ins or global booking platforms.</td></tr>
+          <tr><td data-i18n="esim.r2a">Concert &amp; attraction tickets</td><td data-i18n="esim.r2b">Use the global ticket sites (Interpark Global, Ticketlink Global) or Klook / Creatrip.</td></tr>
+          <tr><td data-i18n="esim.r3a">Hailing a taxi</td><td data-i18n="esim.r3b">Kakao T (register with your home number) or Uber, or use a taxi stand.</td></tr>
+          <tr><td data-i18n="esim.r4a">Calling a salon, clinic or studio</td><td data-i18n="esim.r4b">Message on Instagram or email; or call 1330 and ask the interpreter to make the call for you.</td></tr>
+          <tr><td data-i18n="esim.r5a">Online shopping &amp; delivery</td><td data-i18n="esim.r5b">Mostly closed to visitors without a Korean ID — buy in stores instead.</td></tr>
+          <tr><td data-i18n="esim.r6a">Paying</td><td data-i18n="esim.r6b">Visa / Mastercard or WOWPASS — no Korean bank account needed.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <aside class="tip">
+      <strong data-i18n="esim.tipLabel">Tip</strong>
+      <p data-i18n="esim.tip">Public Wi-Fi is common in airports, cafés and subway stations, but it is patchy inside stations and on buses. A data eSIM keeps maps and translation working everywhere.</p>
+    </aside>
+
+    <div class="cta-card" hidden>
+      <div>
+        <p class="cta-kicker" data-i18n="cta.ad">Affiliate link · we may earn a commission</p>
+        <h3 data-i18n="esim.ctaTitle">Get connected the moment you land</h3>
+        <p data-i18n="esim.ctaText">Compare a Korea data eSIM that activates instantly on arrival — no Korean number, no store visit.</p>
+      </div>
+      <a class="btn btn-primary cta" href="{{AFFILIATE_ESIM}}" target="_blank" rel="sponsored noopener" data-affiliate-slot="ESIM" data-i18n="esim.ctaBtn">Compare eSIM plans →</a>
+    </div>
+  </section>
+
+  <!-- ===================== 02 PAYMENTS ===================== -->
+  <section class="guide wrap" id="pay">
+    <header class="guide-head">
+      <span class="guide-num" aria-hidden="true">02</span>
+      <div>
+        <p class="eyebrow" data-i18n="pay.eyebrow">02 · MONEY</p>
+        <h2 data-i18n="pay.title">Payments &amp; tax refund</h2>
+        <p class="sec-sub" data-i18n="pay.sub">Korea is a card-first country. One travel card, a WOWPASS prepaid card and a little cash will cover almost everything.</p>
+      </div>
+    </header>
+
+    <div class="answer">
+      <strong data-i18n="pay.ansLabel">Quick answer</strong>
+      <p data-i18n="pay.ans">Use a Visa or Mastercard travel card for daily spending, add a WOWPASS card (made for foreign visitors) for shops and transit, and always carry your passport on shopping days to claim the 10% VAT refund.</p>
+    </div>
+
+    <h3 data-i18n="pay.h1">Cards &amp; cash</h3>
+    <p data-i18n="pay.p1">Visa and Mastercard are accepted almost everywhere, including small cafés and taxis; American Express is less common. Chip-and-sign or chip-and-PIN is the norm — tap-to-pay is growing but not universal. Some small shops accept only Korean cards or cash, so keep 30,000–50,000 KRW in cash. ATMs at convenience stores and airports accept overseas cards.</p>
+
+    <h3 data-i18n="pay.h2">WOWPASS — the visitor prepaid card</h3>
+    <ul class="list">
+      <li data-i18n="pay.wow1">Who and where: foreign passport holders only (one card per passport). Issue it at a kiosk at Incheon Airport T1/T2, Gimpo Airport, major subway stations (Seoul Station, Hongdae, Myeongdong…), hotels and CU stores — check the kiosk map in the app.</li>
+      <li data-i18n="pay.wow2">How to get it: scan your passport at the kiosk, pay the issue fee (about 5,000–6,000 KRW — confirm on screen) and collect the card, or pre-order an airport pickup package.</li>
+      <li data-i18n="pay.wow3">Top up: insert foreign banknotes (16 currencies) at the kiosk — the official FAQ lists no exchange fee — or top up in the app with an overseas card. Limits: 1,000,000 KRW at once, 2,000,000 KRW per day, 10,000,000 KRW per week.</li>
+      <li data-i18n="pay.wow4">Two separate balances: (1) the shop-payment balance — insert the chip at the till, offline only, no online payments; (2) the T-money transit balance — tap on subways, buses, taxis and convenience stores. You must top up the transit balance separately (cash at a subway station or convenience store, or by NFC transfer in the WOWPASS app).</li>
+      <li data-i18n="pay.wow5">Cash out leftovers before you leave: withdraw the remaining shop balance in KRW at a WOWPASS kiosk (not at Incheon Airport machines; up to 100,000 KRW per withdrawal, 1,000 KRW fee).</li>
+      <li data-i18n="pay.wow6">Lost card? Freeze it in the app; the shop balance moves to a reissued card, but a lost T-money balance cannot be recovered — load transit credit in small amounts.</li>
+    </ul>
+
+    <h3 data-i18n="pay.h3">Seoul subway — overseas cards now work at ticket machines</h3>
+    <p data-i18n="pay.subway1">Since 17 March 2026, the new ticket kiosks in all 273 stations of Seoul Metro Lines 1–8 (440 machines) accept overseas Visa / Mastercard credit and debit cards, plus Korean mobile pay. An average 3.7% service fee applies to overseas-card purchases.</p>
+    <ul class="list">
+      <li data-i18n="pay.s1">Buy a single-journey ticket, or buy and recharge a Climate Card short-term pass, at the kiosk — no cash or currency exchange trip needed.</li>
+      <li data-i18n="pay.s2">Climate Card short-term pass — unlimited Seoul subway and Seoul city buses: 1 day 5,000 / 2 days 8,000 / 3 days 10,000 / 5 days 15,000 / 7 days 20,000 KRW (physical card 3,000 KRW extra). The clock starts on the day you recharge; valid until the last train on the final day.</li>
+      <li data-i18n="pay.s3">Coverage: Seoul-area subway + Seoul-licensed city/village buses; you may ride the Airport Railroad (AREX) from Seoul-area stations and get off at Incheon Airport T1/T2, but you cannot board an AREX train at the airport with this pass. Not covered: Sinbundang Line, GTX, intercity/airport buses, Seoul Bike.</li>
+      <li data-i18n="pay.s4">A rechargeable T-money card (2,500–4,000 KRW at any convenience store) is loaded with cash only and works nationwide on subways, buses and taxis; it stays valid for years.</li>
+    </ul>
+
+    <h3 data-i18n="pay.h4">Tax refund (VAT) — the 30-second version</h3>
+    <ul class="list">
+      <li data-i18n="pay.tax1">Look for the 'Tax Free' logo. Minimum 15,000 KRW per purchase; goods must leave Korea within 3 months. Food, lodging, services and duty-free-store purchases are not included.</li>
+      <li data-i18n="pay.tax2">Carry your physical passport on shopping days — the shop scans it to issue the refund slip.</li>
+      <li data-i18n="pay.tax3">Immediate refund at the store: VAT is deducted at checkout when one purchase is under 1,000,000 KRW and your total immediate refunds during the trip stay at or below 5,000,000 KRW.</li>
+      <li data-i18n="pay.tax4">Airport refund: get the refund slip at the shop, then on departure day scan your passport and slip at the customs kiosk or counter BEFORE you check in your bag (customs may inspect the goods). After immigration, collect cash or a card refund at the refund counter.</li>
+      <li data-i18n="pay.tax5">What you get back is a share of the roughly 9% VAT inside the price, not the full 10%: e.g. a 100,000 KRW purchase typically refunds about 7,000 KRW.</li>
+    </ul>
+
+    <aside class="tip">
+      <strong data-i18n="pay.tipLabel">Tip</strong>
+      <p data-i18n="pay.tip">Keep the refund slip separate from the receipt — customs needs the slip, not the receipt. If you use an airport refund, do not put the goods in your checked suitcase before the customs check.</p>
+    </aside>
+
+    <div class="cta-card" hidden>
+      <div>
+        <p class="cta-kicker" data-i18n="cta.ad">Affiliate link · we may earn a commission</p>
+        <h3 data-i18n="pay.ctaTitle">Get your transport pass sorted before you land</h3>
+        <p data-i18n="pay.ctaText">Compare Korea transport passes, airport transfers and travel cards in one place.</p>
+      </div>
+      <a class="btn btn-primary cta" href="{{AFFILIATE_PASS}}" target="_blank" rel="sponsored noopener" data-affiliate-slot="PASS" data-i18n="pay.ctaBtn">Browse transport passes →</a>
+    </div>
+  </section>
+
+  <!-- ===================== 03 MAPS ===================== -->
+  <section class="guide wrap" id="maps">
+    <header class="guide-head">
+      <span class="guide-num" aria-hidden="true">03</span>
+      <div>
+        <p class="eyebrow" data-i18n="maps.eyebrow">03 · MAPS &amp; TRANSIT</p>
+        <h2 data-i18n="maps.title">Maps &amp; getting around</h2>
+        <p class="sec-sub" data-i18n="maps.sub">The right two apps, the right address trick, and the fastest route from Incheon Airport.</p>
+      </div>
+    </header>
+
+    <div class="answer">
+      <strong data-i18n="maps.ansLabel">Quick answer</strong>
+      <p data-i18n="maps.ans">Do not rely on Google Maps for walking or driving directions inside Korea. Install Naver Map (English / 日本語 / 中文) and KakaoMap, and keep Kakao T for taxis.</p>
+    </div>
+
+    <h3 data-i18n="maps.h1">Why Google Maps falls short — and what to use</h3>
+    <p data-i18n="maps.p1">In Korea, Google Maps has offered only limited navigation (no driving or walking directions) because high-precision map data could not be exported. In February 2026 the government conditionally approved the export and Google began meeting the conditions from August 2026, so some navigation may start to appear — but Naver Map and KakaoMap remain the apps locals and visitors use every day.</p>
+    <ul class="list">
+      <li data-i18n="maps.app1">Naver Map — the best all-round choice. Switch the language to English, 日本語 or 中文 in Settings. Accurate walking, subway and bus routes with arrival times and transfer exits; save places and share them.</li>
+      <li data-i18n="maps.app2">KakaoMap — Korean / English interface. Excellent for local reviews and ratings; pairs with the Kakao T taxi app.</li>
+      <li data-i18n="maps.app3">Google Maps — still handy for finding a place's English name or opening hours, then copy the Korean name into Naver Map.</li>
+    </ul>
+
+    <aside class="tip">
+      <strong data-i18n="maps.tipLabel">Address trick</strong>
+      <p data-i18n="maps.tip">Many restaurants and studios have no English name. Screenshot the Korean name and address and show it to the taxi driver; search Naver Map by the Korean text when English returns nothing. At Incheon Airport arrivals, look for the subway and AREX signs — they are in four languages.</p>
+    </aside>
+
+    <h3 data-i18n="maps.h2">Incheon Airport (ICN) → Seoul</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="maps.th1">Option</th>
+            <th data-i18n="maps.th2">Time</th>
+            <th data-i18n="maps.th3">Fare (adult, one way)</th>
+            <th data-i18n="maps.th4">Good to know</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-i18n="maps.row1a">AREX All-stop train (commuter)</td>
+            <td data-i18n="maps.row1b">59–66 min</td>
+            <td data-i18n="maps.row1c">4,750 KRW (T1) · 5,350 KRW (T2)</td>
+            <td data-i18n="maps.row1d">Uses T-money / WOWPASS / Climate Card; every 5–10 min from about 05:20 to 23:40 from Seoul Station.</td>
+          </tr>
+          <tr>
+            <td data-i18n="maps.row2a">AREX Direct (Express) train</td>
+            <td data-i18n="maps.row2b">43 min (T1) · 51 min (T2)</td>
+            <td data-i18n="maps.row2c">13,000 KRW</td>
+            <td data-i18n="maps.row2d">Non-stop, assigned seat, separate ticket (T-money not accepted); 56 trains a day since Oct 2026; City Airport Terminal access at Seoul Station.</td>
+          </tr>
+          <tr>
+            <td data-i18n="maps.row3a">Airport limousine bus</td>
+            <td data-i18n="maps.row3b">60–90 min</td>
+            <td data-i18n="maps.row3c">About 15,000–18,000 KRW</td>
+            <td data-i18n="maps.row3d">Best for hotels away from the AREX line; buy at the kiosk or counter by the exit.</td>
+          </tr>
+          <tr>
+            <td data-i18n="maps.row4a">Taxi</td>
+            <td data-i18n="maps.row4b">50–80 min</td>
+            <td data-i18n="maps.row4c">Metered (Seoul base fare 4,800 KRW) + tolls</td>
+            <td data-i18n="maps.row4d">Kakao T or Uber, or the official taxi queue; night surcharge applies.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 data-i18n="maps.h3">Getting around the city</h3>
+    <ul class="list">
+      <li data-i18n="maps.c1">Subway is fastest and costs 1,550 KRW per ride (within 10 km) with T-money; signs and announcements are in Korean, English, Chinese and Japanese.</li>
+      <li data-i18n="maps.c2">Buses use the same T-money card; the Seoul Climate Card short-term pass is the best value if you take 3+ rides a day.</li>
+      <li data-i18n="maps.c3">Taxis are metered and can be paid by card; use Kakao T (English) or Uber to avoid language issues.</li>
+      <li data-i18n="maps.c4">Walking routes are best in Naver Map; building addresses are often in Korean only.</li>
+    </ul>
+
+    <div class="cta-card">
+      <div>
+        <p class="cta-kicker" data-i18n="cta.ad">Affiliate link · we may earn a commission</p>
+        <h3 data-i18n="maps.ctaTitle">Book your airport transfer or AREX ticket</h3>
+        <p data-i18n="maps.ctaText">Reserve an AREX ticket, private transfer or airport bus in advance and skip the queue at the counter.</p>
+      </div>
+      <a class="btn btn-primary cta" href="https://www.trip.com/airport-transfers/index/?Allianceid=11789947&amp;SID=338792028&amp;trip_sub1=guidehub_arex&amp;trip_sub3=D22562164" target="_blank" rel="sponsored noopener" data-affiliate-slot="AREX" data-i18n="maps.ctaBtn">See airport transfer options →</a>
+    </div>
+  </section>
+
+  <!-- ===================== 04 RESERVATIONS ===================== -->
+  <section class="guide wrap" id="book">
+    <header class="guide-head">
+      <span class="guide-num" aria-hidden="true">04</span>
+      <div>
+        <p class="eyebrow" data-i18n="book.eyebrow">04 · RESERVATIONS</p>
+        <h2 data-i18n="book.title">Reservations &amp; K-beauty / experiences</h2>
+        <p class="sec-sub" data-i18n="book.sub">How to book salons, hanbok, photo studios, concerts and tours when every local site wants a Korean phone number.</p>
+      </div>
+    </header>
+
+    <div class="answer">
+      <strong data-i18n="book.ansLabel">Quick answer</strong>
+      <p data-i18n="book.ans">Book through global platforms (Creatrip, Klook, Trip.com) that accept an email address and an overseas card and send an English voucher. For independent shops, message them on Instagram or let your hotel call — or use the free 1330 interpreting line.</p>
+    </div>
+
+    <h3 data-i18n="book.h1">5 ways around the 'Korean number' wall</h3>
+    <ol class="steps">
+      <li data-i18n="book.w1">Global booking sites — Creatrip (K-beauty, salons, hanbok, photo studios), Klook (activities, tickets, eSIM) and Trip.com (hotels, flights, tours): sign up with email, pay by overseas card, show the voucher.</li>
+      <li data-i18n="book.w2">Direct message — most salons and studios reply on Instagram or by email; write in English and use a translation app.</li>
+      <li data-i18n="book.w3">Hotel front desk — ask them to call and confirm a time for you; this works for restaurants, taxis and salons alike.</li>
+      <li data-i18n="book.w4">Call 1330 — the 24/7 Korea Travel Hotline provides free interpretation (English, Japanese, Chinese) and can call the shop together with you.</li>
+      <li data-i18n="book.w5">Walk in — weekday mornings and early afternoons are the quietest times at salons and studios; book the same day on Naver Map if available.</li>
+    </ol>
+
+    <h3 data-i18n="book.h2">Popular bookings &amp; what to expect</h3>
+    <ul class="list">
+      <li data-i18n="book.b1">Hair, personal colour, makeup, nails, photo studios — most take a deposit online (often 10,000–50,000 KRW) and the rest in store; arrive 5–10 minutes early.</li>
+      <li data-i18n="book.b2">Hanbok and school-uniform rentals — book a morning slot for the best choice, especially near Gyeongbokgung and Ikseondong.</li>
+      <li data-i18n="book.b3">K-pop concerts and big events — use the global ticket sites (Interpark Global, Ticketlink Global); local sites require a Korean ID or phone number.</li>
+      <li data-i18n="book.b4">Theme parks, DMZ tours, cooking classes, K-pop dance — book 1–2 weeks ahead on Klook or Creatrip; most vouchers are QR codes.</li>
+      <li data-i18n="book.b5">Restaurant queues — many popular places use a table app, others are first-come. Go at opening time, ask your hotel to call, or pick lunch on weekdays.</li>
+    </ul>
+
+    <aside class="tip">
+      <strong data-i18n="book.tipLabel">Tip</strong>
+      <p data-i18n="book.tip">Deposits are usually non-refundable within 24–72 hours of the appointment. Check the cancellation policy before paying and keep the voucher screenshot in case you have no signal.</p>
+    </aside>
+
+    <div class="cta-card">
+      <div>
+        <p class="cta-kicker" data-i18n="cta.ad">Affiliate link · we may earn a commission</p>
+        <h3 data-i18n="book.ctaTitle">Book K-beauty, hanbok, photo studios &amp; experiences</h3>
+        <p data-i18n="book.ctaText">Compare salons, rentals, photo studios and activities that accept overseas cards and email sign-up.</p>
+      </div>
+      <a class="btn btn-primary cta" href="https://creatrip.com/en?utm_source=AFF-yukpmgt" target="_blank" rel="sponsored noopener" data-affiliate-slot="EXPERIENCE" data-i18n="book.ctaBtn">Browse experiences →</a>
+    </div>
+  </section>
+
+  <!-- ===================== 05 STAY & SAFETY ===================== -->
+  <section class="guide wrap" id="stay">
+    <header class="guide-head">
+      <span class="guide-num" aria-hidden="true">05</span>
+      <div>
+        <p class="eyebrow" data-i18n="stay.eyebrow">05 · STAY &amp; SAFETY</p>
+        <h2 data-i18n="stay.title">Accommodation &amp; emergency contacts</h2>
+        <p class="sec-sub" data-i18n="stay.sub">A foreigner-friendly hotel, and the five numbers that fix almost any problem in Korea.</p>
+      </div>
+    </header>
+
+    <div class="answer">
+      <strong data-i18n="stay.ansLabel">Quick answer</strong>
+      <p data-i18n="stay.ans">Book a hotel that accepts foreign passports and has an English-speaking front desk (global booking sites make this easy). Save 1330, 112 and 119 in your phone before you arrive.</p>
+    </div>
+
+    <h3 data-i18n="stay.h1">Choosing and booking a hotel</h3>
+    <ul class="list">
+      <li data-i18n="stay.s1">Book through a global OTA (Trip.com, etc.) — English confirmation, no Korean number needed, and you can save the voucher offline.</li>
+      <li data-i18n="stay.s2">Check that the hotel says 'foreign guests welcome' and 'English-speaking staff' if you want help with calls and taxis; guesthouses may use self check-in by email code.</li>
+      <li data-i18n="stay.s3">Typical check-in is 15:00 and check-out 11:00; most hotels store luggage free before check-in and after check-out.</li>
+      <li data-i18n="stay.s4">Pick a neighbourhood near a subway line you will use — Myeongdong / Jongno (first-timers), Hongdae (youth &amp; cafés), Seoul Station (AREX direct), Gangnam (shopping).</li>
+      <li data-i18n="stay.s5">Confirm the total: 10% VAT is usually included; some hotels add a refundable deposit hold on your card at check-in.</li>
+    </ul>
+
+    <h3 id="helplines" data-i18n="stay.h2">Emergency &amp; help numbers</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="stay.th1">Service</th>
+            <th data-i18n="stay.th2">Number</th>
+            <th data-i18n="stay.th3">What it covers</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td data-i18n="stay.e1a">Police</td><td><strong>112</strong></td><td data-i18n="stay.e1c">24/7, free. Lost property, theft, safety.</td></tr>
+          <tr><td data-i18n="stay.e2a">Fire &amp; ambulance</td><td><strong>119</strong></td><td data-i18n="stay.e2c">24/7, free. Medical emergencies and fire.</td></tr>
+          <tr><td data-i18n="stay.e3a">Korea Travel Hotline</td><td><strong>1330</strong></td><td data-i18n="stay.e3c">24/7 in Korean, English, Japanese, Chinese; other languages 08:00–19:00. Free interpretation, travel info, complaints, connecting you to police or 119. From abroad: +82-2-1330.</td></tr>
+          <tr><td data-i18n="stay.e4a">Immigration Contact Center</td><td><strong>1345</strong></td><td data-i18n="stay.e4c">09:00–22:00 (Korean / English / Chinese); other languages 09:00–18:00. Visas, stays, lost registration.</td></tr>
+          <tr><td data-i18n="stay.e5a">Seoul Dasan Call Center</td><td><strong>120</strong></td><td data-i18n="stay.e5c">24/7 in Korean; foreign-language help (English, Chinese, Japanese, Vietnamese, Mongolian) weekdays 09:00–18:00. Seoul city services, public transport info and complaints.</td></tr>
+          <tr><td data-i18n="stay.e6a">Your embassy</td><td data-i18n="stay.e6b">Save it</td><td data-i18n="stay.e6c">Lost passport: file a police report (112), then contact your embassy.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <aside class="tip">
+      <strong data-i18n="stay.tipLabel">If something goes wrong</strong>
+      <p data-i18n="stay.tip">Lost passport → police report (112) + embassy. Medical problem → 119, then ask 1330 for an interpreter. Taxi or price complaint → 1330. Keep a photo of your passport and insurance details in your email.</p>
+    </aside>
+
+    <div class="cta-card">
+      <div>
+        <p class="cta-kicker" data-i18n="cta.ad">Affiliate link · we may earn a commission</p>
+        <h3 data-i18n="stay.ctaTitle">Find a hotel that accepts foreign guests</h3>
+        <p data-i18n="stay.ctaText">Compare hotels and guesthouses with English-friendly booking and free cancellation.</p>
+      </div>
+      <a class="btn btn-primary cta" href="https://www.trip.com/hotels/w/home?Allianceid=11789947&amp;SID=338792028&amp;trip_sub1=guidehub_hotel&amp;trip_sub3=D22562122" target="_blank" rel="sponsored noopener" data-affiliate-slot="HOTEL" data-i18n="stay.ctaBtn">Search hotels →</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-disc">
+      <strong data-i18n="footer.discTitle">Affiliate disclosure</strong>
+      <span data-i18n="footer.disc">This page contains affiliate links. If you book or buy through them, we may earn a small commission at no extra cost to you — it never changes the price you pay. We only recommend services we think are genuinely useful for visitors. This is a free guide; no sign-up is required.</span>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h3 data-i18n="footer.sourcesTitle">Official links</h3>
+        <ul>
+          <li><a href="https://english.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp" target="_blank" rel="noopener" data-i18n="footer.src1">VisitKorea — 1330 Travel Hotline</a></li>
+          <li><a href="https://news.seoul.go.kr/traffic/archives/510651" target="_blank" rel="noopener" data-i18n="footer.src2">Seoul — Climate Card short-term pass</a></li>
+          <li><a href="https://news.seoul.go.kr/traffic/archives/516544" target="_blank" rel="noopener" data-i18n="footer.src3">Seoul — overseas cards at subway kiosks</a></li>
+          <li><a href="https://www.airportrailroad.com/" target="_blank" rel="noopener" data-i18n="footer.src4">AREX — Airport Railroad fares &amp; timetable</a></li>
+          <li><a href="https://wowpass.io/ko/guide" target="_blank" rel="noopener" data-i18n="footer.src5">WOWPASS — user guide</a></li>
+          <li><a href="https://english.visitseoul.net/Tax-Refund/Tax-Refund" target="_blank" rel="noopener" data-i18n="footer.src6">Seoul — Tax Refund guide</a></li>
+          <li><a href="https://map.naver.com/" target="_blank" rel="noopener" data-i18n="footer.src7">Naver Map</a></li>
+          <li><a href="https://map.kakao.com/" target="_blank" rel="noopener" data-i18n="footer.src8">KakaoMap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="footer.aboutTitle">About this guide</h3>
+        <p data-i18n="footer.checked">Prices, schedules and rules checked December 2026. Things change — confirm with the official provider before you pay.</p>
+        <p data-i18n="footer.tagline">Free guide · no sign-up · verified December 2026</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.tagline2">KOREA CHEAT SHEET · EN / 日本語 / 中文</span>
+      <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var I18N = {
+    en: {
+      "a11y.skip": "Skip to content",
+      "brand.name": "KOREA CHEAT SHEET",
+      "disc.title": "Affiliate disclosure",
+      "disc.body": "This page contains affiliate links. If you book or buy through them, we may earn a small commission at no extra cost to you — it never changes the price you pay. We only recommend services we think are genuinely useful for visitors. This is a free guide; no sign-up is required.",
+      "hero.kicker": "FREE PRACTICAL GUIDE · FACT-CHECKED DECEMBER 2026",
+      "hero.title": "Korea without a Korean phone number, card, or local bank account.",
+      "hero.lede": "Five real problems every visitor hits — connectivity, payment, maps, reservations and emergencies — each with the exact step-by-step fix that locals and experienced travelers use.",
+      "hero.cta1": "Jump to the 5 fixes",
+      "hero.cta2": "Emergency numbers",
+      "hero.fact1": "Travel hotline · 24/7",
+      "hero.fact2": "Police / Fire & Ambulance",
+      "hero.fact3": "Card-first · cash as backup",
+      "problems.eyebrow": "START HERE",
+      "problems.title": "5 problems, 5 fixes",
+      "problems.sub": "Tap a card to read the short version, plus the exact apps, rules and prices.",
+      "problems.p1t": "eSIM & surviving without a Korean phone number",
+      "problems.p1d": "Get online the minute you land, and sidestep local sign-ups that ask for a Korean number.",
+      "problems.p2t": "Payments & tax refund",
+      "problems.p2d": "WOWPASS, overseas cards on the subway, and how to actually get your VAT back.",
+      "problems.p3t": "Maps & getting around",
+      "problems.p3d": "Why Google Maps isn't enough in Korea, and the fastest way in from Incheon Airport.",
+      "problems.p4t": "Reservations & K-beauty experiences",
+      "problems.p4d": "Book salons, hanbok, photo studios and tickets without a Korean phone number.",
+      "problems.p5t": "Accommodation & emergency contacts",
+      "problems.p5d": "Pick a foreigner-friendly hotel and keep the right numbers on speed dial.",
+      "cta.ad": "Affiliate link · we may earn a commission",
+
+      "esim.eyebrow": "01 · CONNECTIVITY",
+      "esim.title": "eSIM & surviving without a Korean phone number",
+      "esim.sub": "You almost never need a Korean phone number as a visitor. You do need data from the moment you land.",
+      "esim.ansLabel": "Quick answer",
+      "esim.ans": "Buy a data-only travel eSIM before you fly and install it at home. Keep your home SIM active for bank SMS codes. For local bookings that demand a Korean number, use a global booking platform, your hotel desk, or the 24/7 interpreting line 1330.",
+      "esim.h1": "Before you fly — 5-minute checklist",
+      "esim.step1": "Check your phone is carrier-unlocked and eSIM-ready (Settings → Cellular / Mobile Service → Add eSIM).",
+      "esim.step2": "Buy a Korea data-only eSIM and install it while you still have home Wi-Fi — installation needs an internet connection.",
+      "esim.step3": "On landing, turn on the travel eSIM and its data roaming; switch off data roaming on your home line.",
+      "esim.step4": "Keep your home SIM (or a second physical SIM) available for one-time SMS codes from your bank.",
+      "esim.step5": "Download before you land: Naver Map, KakaoMap, Papago (translator), and screenshot every booking voucher.",
+      "esim.h2": "When something asks for a Korean phone number",
+      "esim.th1": "Situation",
+      "esim.th2": "What to do instead",
+      "esim.r1a": "Restaurant queues, local apps, food delivery",
+      "esim.r1b": "Ask your hotel front desk to call or order; use walk-ins or global booking platforms.",
+      "esim.r2a": "Concert & attraction tickets",
+      "esim.r2b": "Use the global ticket sites (Interpark Global, Ticketlink Global) or Klook / Creatrip.",
+      "esim.r3a": "Hailing a taxi",
+      "esim.r3b": "Kakao T (register with your home number) or Uber, or use a taxi stand.",
+      "esim.r4a": "Calling a salon, clinic or studio",
+      "esim.r4b": "Message on Instagram or email; or call 1330 and ask the interpreter to make the call for you.",
+      "esim.r5a": "Online shopping & delivery",
+      "esim.r5b": "Mostly closed to visitors without a Korean ID — buy in stores instead.",
+      "esim.r6a": "Paying",
+      "esim.r6b": "Visa / Mastercard or WOWPASS — no Korean bank account needed.",
+      "esim.tipLabel": "Tip",
+      "esim.tip": "Public Wi-Fi is common in airports, cafés and subway stations, but it is patchy inside stations and on buses. A data eSIM keeps maps and translation working everywhere.",
+      "esim.ctaTitle": "Get connected the moment you land",
+      "esim.ctaText": "Compare a Korea data eSIM that activates instantly on arrival — no Korean number, no store visit.",
+      "esim.ctaBtn": "Compare eSIM plans →",
+
+      "pay.eyebrow": "02 · MONEY",
+      "pay.title": "Payments & tax refund",
+      "pay.sub": "Korea is a card-first country. One travel card, a WOWPASS prepaid card and a little cash will cover almost everything.",
+      "pay.ansLabel": "Quick answer",
+      "pay.ans": "Use a Visa or Mastercard travel card for daily spending, add a WOWPASS card (made for foreign visitors) for shops and transit, and always carry your passport on shopping days to claim the 10% VAT refund.",
+      "pay.h1": "Cards & cash",
+      "pay.p1": "Visa and Mastercard are accepted almost everywhere, including small cafés and taxis; American Express is less common. Chip-and-sign or chip-and-PIN is the norm — tap-to-pay is growing but not universal. Some small shops accept only Korean cards or cash, so keep 30,000–50,000 KRW in cash. ATMs at convenience stores and airports accept overseas cards.",
+      "pay.h2": "WOWPASS — the visitor prepaid card",
+      "pay.wow1": "Who and where: foreign passport holders only (one card per passport). Issue it at a kiosk at Incheon Airport T1/T2, Gimpo Airport, major subway stations (Seoul Station, Hongdae, Myeongdong…), hotels and CU stores — check the kiosk map in the app.",
+      "pay.wow2": "How to get it: scan your passport at the kiosk, pay the issue fee (about 5,000–6,000 KRW — confirm on screen) and collect the card, or pre-order an airport pickup package.",
+      "pay.wow3": "Top up: insert foreign banknotes (16 currencies) at the kiosk — the official FAQ lists no exchange fee — or top up in the app with an overseas card. Limits: 1,000,000 KRW at once, 2,000,000 KRW per day, 10,000,000 KRW per week.",
+      "pay.wow4": "Two separate balances: (1) the shop-payment balance — insert the chip at the till, offline only, no online payments; (2) the T-money transit balance — tap on subways, buses, taxis and convenience stores. You must top up the transit balance separately (cash at a subway station or convenience store, or by NFC transfer in the WOWPASS app).",
+      "pay.wow5": "Cash out leftovers before you leave: withdraw the remaining shop balance in KRW at a WOWPASS kiosk (not at Incheon Airport machines; up to 100,000 KRW per withdrawal, 1,000 KRW fee).",
+      "pay.wow6": "Lost card? Freeze it in the app; the shop balance moves to a reissued card, but a lost T-money balance cannot be recovered — load transit credit in small amounts.",
+      "pay.h3": "Seoul subway — overseas cards now work at ticket machines",
+      "pay.subway1": "Since 17 March 2026, the new ticket kiosks in all 273 stations of Seoul Metro Lines 1–8 (440 machines) accept overseas Visa / Mastercard credit and debit cards, plus Korean mobile pay. An average 3.7% service fee applies to overseas-card purchases.",
+      "pay.s1": "Buy a single-journey ticket, or buy and recharge a Climate Card short-term pass, at the kiosk — no cash or currency exchange trip needed.",
+      "pay.s2": "Climate Card short-term pass — unlimited Seoul subway and Seoul city buses: 1 day 5,000 / 2 days 8,000 / 3 days 10,000 / 5 days 15,000 / 7 days 20,000 KRW (physical card 3,000 KRW extra). The clock starts on the day you recharge; valid until the last train on the final day.",
+      "pay.s3": "Coverage: Seoul-area subway + Seoul-licensed city/village buses; you may ride the Airport Railroad (AREX) from Seoul-area stations and get off at Incheon Airport T1/T2, but you cannot board an AREX train at the airport with this pass. Not covered: Sinbundang Line, GTX, intercity/airport buses, Seoul Bike.",
+      "pay.s4": "A rechargeable T-money card (2,500–4,000 KRW at any convenience store) is loaded with cash only and works nationwide on subways, buses and taxis; it stays valid for years.",
+      "pay.h4": "Tax refund (VAT) — the 30-second version",
+      "pay.tax1": "Look for the 'Tax Free' logo. Minimum 15,000 KRW per purchase; goods must leave Korea within 3 months. Food, lodging, services and duty-free-store purchases are not included.",
+      "pay.tax2": "Carry your physical passport on shopping days — the shop scans it to issue the refund slip.",
+      "pay.tax3": "Immediate refund at the store: VAT is deducted at checkout when one purchase is under 1,000,000 KRW and your total immediate refunds during the trip stay at or below 5,000,000 KRW.",
+      "pay.tax4": "Airport refund: get the refund slip at the shop, then on departure day scan your passport and slip at the customs kiosk or counter BEFORE you check in your bag (customs may inspect the goods). After immigration, collect cash or a card refund at the refund counter.",
+      "pay.tax5": "What you get back is a share of the roughly 9% VAT inside the price, not the full 10%: e.g. a 100,000 KRW purchase typically refunds about 7,000 KRW.",
+      "pay.tipLabel": "Tip",
+      "pay.tip": "Keep the refund slip separate from the receipt — customs needs the slip, not the receipt. If you use an airport refund, do not put the goods in your checked suitcase before the customs check.",
+      "pay.ctaTitle": "Get your transport pass sorted before you land",
+      "pay.ctaText": "Compare Korea transport passes, airport transfers and travel cards in one place.",
+      "pay.ctaBtn": "Browse transport passes →",
+
+      "maps.eyebrow": "03 · MAPS & TRANSIT",
+      "maps.title": "Maps & getting around",
+      "maps.sub": "The right two apps, the right address trick, and the fastest route from Incheon Airport.",
+      "maps.ansLabel": "Quick answer",
+      "maps.ans": "Do not rely on Google Maps for walking or driving directions inside Korea. Install Naver Map (English / 日本語 / 中文) and KakaoMap, and keep Kakao T for taxis.",
+      "maps.h1": "Why Google Maps falls short — and what to use",
+      "maps.p1": "In Korea, Google Maps has offered only limited navigation (no driving or walking directions) because high-precision map data could not be exported. In February 2026 the government conditionally approved the export and Google began meeting the conditions from August 2026, so some navigation may start to appear — but Naver Map and KakaoMap remain the apps locals and visitors use every day.",
+      "maps.app1": "Naver Map — the best all-round choice. Switch the language to English, 日本語 or 中文 in Settings. Accurate walking, subway and bus routes with arrival times and transfer exits; save places and share them.",
+      "maps.app2": "KakaoMap — Korean / English interface. Excellent for local reviews and ratings; pairs with the Kakao T taxi app.",
+      "maps.app3": "Google Maps — still handy for finding a place's English name or opening hours, then copy the Korean name into Naver Map.",
+      "maps.tipLabel": "Address trick",
+      "maps.tip": "Many restaurants and studios have no English name. Screenshot the Korean name and address and show it to the taxi driver; search Naver Map by the Korean text when English returns nothing. At Incheon Airport arrivals, look for the subway and AREX signs — they are in four languages.",
+      "maps.h2": "Incheon Airport (ICN) → Seoul",
+      "maps.th1": "Option",
+      "maps.th2": "Time",
+      "maps.th3": "Fare (adult, one way)",
+      "maps.th4": "Good to know",
+      "maps.row1a": "AREX All-stop train (commuter)",
+      "maps.row1b": "59–66 min",
+      "maps.row1c": "4,750 KRW (T1) · 5,350 KRW (T2)",
+      "maps.row1d": "Uses T-money / WOWPASS / Climate Card; every 5–10 min from about 05:20 to 23:40 from Seoul Station.",
+      "maps.row2a": "AREX Direct (Express) train",
+      "maps.row2b": "43 min (T1) · 51 min (T2)",
+      "maps.row2c": "13,000 KRW",
+      "maps.row2d": "Non-stop, assigned seat, separate ticket (T-money not accepted); 56 trains a day since Oct 2026; City Airport Terminal access at Seoul Station.",
+      "maps.row3a": "Airport limousine bus",
+      "maps.row3b": "60–90 min",
+      "maps.row3c": "About 15,000–18,000 KRW",
+      "maps.row3d": "Best for hotels away from the AREX line; buy at the kiosk or counter by the exit.",
+      "maps.row4a": "Taxi",
+      "maps.row4b": "50–80 min",
+      "maps.row4c": "Metered (Seoul base fare 4,800 KRW) + tolls",
+      "maps.row4d": "Kakao T or Uber, or the official taxi queue; night surcharge applies.",
+      "maps.h3": "Getting around the city",
+      "maps.c1": "Subway is fastest and costs 1,550 KRW per ride (within 10 km) with T-money; signs and announcements are in Korean, English, Chinese and Japanese.",
+      "maps.c2": "Buses use the same T-money card; the Seoul Climate Card short-term pass is the best value if you take 3+ rides a day.",
+      "maps.c3": "Taxis are metered and can be paid by card; use Kakao T (English) or Uber to avoid language issues.",
+      "maps.c4": "Walking routes are best in Naver Map; building addresses are often in Korean only.",
+      "maps.ctaTitle": "Book your airport transfer or AREX ticket",
+      "maps.ctaText": "Reserve an AREX ticket, private transfer or airport bus in advance and skip the queue at the counter.",
+      "maps.ctaBtn": "See airport transfer options →",
+
+      "book.eyebrow": "04 · RESERVATIONS",
+      "book.title": "Reservations & K-beauty / experiences",
+      "book.sub": "How to book salons, hanbok, photo studios, concerts and tours when every local site wants a Korean phone number.",
+      "book.ansLabel": "Quick answer",
+      "book.ans": "Book through global platforms (Creatrip, Klook, Trip.com) that accept an email address and an overseas card and send an English voucher. For independent shops, message them on Instagram or let your hotel call — or use the free 1330 interpreting line.",
+      "book.h1": "5 ways around the 'Korean number' wall",
+      "book.w1": "Global booking sites — Creatrip (K-beauty, salons, hanbok, photo studios), Klook (activities, tickets, eSIM) and Trip.com (hotels, flights, tours): sign up with email, pay by overseas card, show the voucher.",
+      "book.w2": "Direct message — most salons and studios reply on Instagram or by email; write in English and use a translation app.",
+      "book.w3": "Hotel front desk — ask them to call and confirm a time for you; this works for restaurants, taxis and salons alike.",
+      "book.w4": "Call 1330 — the 24/7 Korea Travel Hotline provides free interpretation (English, Japanese, Chinese) and can call the shop together with you.",
+      "book.w5": "Walk in — weekday mornings and early afternoons are the quietest times at salons and studios; book the same day on Naver Map if available.",
+      "book.h2": "Popular bookings & what to expect",
+      "book.b1": "Hair, personal colour, makeup, nails, photo studios — most take a deposit online (often 10,000–50,000 KRW) and the rest in store; arrive 5–10 minutes early.",
+      "book.b2": "Hanbok and school-uniform rentals — book a morning slot for the best choice, especially near Gyeongbokgung and Ikseondong.",
+      "book.b3": "K-pop concerts and big events — use the global ticket sites (Interpark Global, Ticketlink Global); local sites require a Korean ID or phone number.",
+      "book.b4": "Theme parks, DMZ tours, cooking classes, K-pop dance — book 1–2 weeks ahead on Klook or Creatrip; most vouchers are QR codes.",
+      "book.b5": "Restaurant queues — many popular places use a table app, others are first-come. Go at opening time, ask your hotel to call, or pick lunch on weekdays.",
+      "book.tipLabel": "Tip",
+      "book.tip": "Deposits are usually non-refundable within 24–72 hours of the appointment. Check the cancellation policy before paying and keep the voucher screenshot in case you have no signal.",
+      "book.ctaTitle": "Book K-beauty, hanbok, photo studios & experiences",
+      "book.ctaText": "Compare salons, rentals, photo studios and activities that accept overseas cards and email sign-up.",
+      "book.ctaBtn": "Browse experiences →",
+
+      "stay.eyebrow": "05 · STAY & SAFETY",
+      "stay.title": "Accommodation & emergency contacts",
+      "stay.sub": "A foreigner-friendly hotel, and the five numbers that fix almost any problem in Korea.",
+      "stay.ansLabel": "Quick answer",
+      "stay.ans": "Book a hotel that accepts foreign passports and has an English-speaking front desk (global booking sites make this easy). Save 1330, 112 and 119 in your phone before you arrive.",
+      "stay.h1": "Choosing and booking a hotel",
+      "stay.s1": "Book through a global OTA (Trip.com, etc.) — English confirmation, no Korean number needed, and you can save the voucher offline.",
+      "stay.s2": "Check that the hotel says 'foreign guests welcome' and 'English-speaking staff' if you want help with calls and taxis; guesthouses may use self check-in by email code.",
+      "stay.s3": "Typical check-in is 15:00 and check-out 11:00; most hotels store luggage free before check-in and after check-out.",
+      "stay.s4": "Pick a neighbourhood near a subway line you will use — Myeongdong / Jongno (first-timers), Hongdae (youth & cafés), Seoul Station (AREX direct), Gangnam (shopping).",
+      "stay.s5": "Confirm the total: 10% VAT is usually included; some hotels add a refundable deposit hold on your card at check-in.",
+      "stay.h2": "Emergency & help numbers",
+      "stay.th1": "Service",
+      "stay.th2": "Number",
+      "stay.th3": "What it covers",
+      "stay.e1a": "Police",
+      "stay.e1c": "24/7, free. Lost property, theft, safety.",
+      "stay.e2a": "Fire & ambulance",
+      "stay.e2c": "24/7, free. Medical emergencies and fire.",
+      "stay.e3a": "Korea Travel Hotline",
+      "stay.e3c": "24/7 in Korean, English, Japanese, Chinese; other languages 08:00–19:00. Free interpretation, travel info, complaints, connecting you to police or 119. From abroad: +82-2-1330.",
+      "stay.e4a": "Immigration Contact Center",
+      "stay.e4c": "09:00–22:00 (Korean / English / Chinese); other languages 09:00–18:00. Visas, stays, lost registration.",
+      "stay.e5a": "Seoul Dasan Call Center",
+      "stay.e5c": "24/7 in Korean; foreign-language help (English, Chinese, Japanese, Vietnamese, Mongolian) weekdays 09:00–18:00. Seoul city services, public transport info and complaints.",
+      "stay.e6a": "Your embassy",
+      "stay.e6b": "Save it",
+      "stay.e6c": "Lost passport: file a police report (112), then contact your embassy.",
+      "stay.tipLabel": "If something goes wrong",
+      "stay.tip": "Lost passport → police report (112) + embassy. Medical problem → 119, then ask 1330 for an interpreter. Taxi or price complaint → 1330. Keep a photo of your passport and insurance details in your email.",
+      "stay.ctaTitle": "Find a hotel that accepts foreign guests",
+      "stay.ctaText": "Compare hotels and guesthouses with English-friendly booking and free cancellation.",
+      "stay.ctaBtn": "Search hotels →",
+
+      "footer.discTitle": "Affiliate disclosure",
+      "footer.disc": "This page contains affiliate links. If you book or buy through them, we may earn a small commission at no extra cost to you — it never changes the price you pay. We only recommend services we think are genuinely useful for visitors. This is a free guide; no sign-up is required.",
+      "footer.sourcesTitle": "Official links",
+      "footer.aboutTitle": "About this guide",
+      "footer.checked": "Prices, schedules and rules checked December 2026. Things change — confirm with the official provider before you pay.",
+      "footer.tagline": "Free guide · no sign-up · verified December 2026",
+      "footer.tagline2": "KOREA CHEAT SHEET · EN / 日本語 / 中文",
+      "footer.top": "Back to top ↑",
+      "footer.src1": "VisitKorea — 1330 Travel Hotline",
+      "footer.src2": "Seoul — Climate Card short-term pass",
+      "footer.src3": "Seoul — overseas cards at subway kiosks",
+      "footer.src4": "AREX — Airport Railroad fares & timetable",
+      "footer.src5": "WOWPASS — user guide",
+      "footer.src6": "Seoul — Tax Refund guide",
+      "footer.src7": "Naver Map",
+      "footer.src8": "KakaoMap",
+
+      "meta.title": "Korea Travel Cheat Sheet — Free Practical Guide (EN / 日本語 / 中文)",
+      "meta.desc": "Free practical guide for visitors to Korea: eSIM without a Korean phone number, payments and tax refund, maps and AREX, reservations and K-beauty, hotels and emergency numbers."
+    },
+
+    ja: {
+      "a11y.skip": "本文へスキップ",
+      "brand.name": "韓国旅チートシート",
+      "disc.title": "アフィリエイト開示",
+      "disc.body": "このページにはアフィリエイトリンクが含まれています。リンク経由で予約・購入された場合、お客様の追加負担なしで当方に紹介料が入ることがあります（価格は変わりません）。旅行者に本当に役立つと考えるサービスのみ紹介しています。登録不要の無料ガイドです。",
+      "hero.kicker": "無料実践ガイド・2026年12月時点の確認情報",
+      "hero.title": "韓国の電話番号も、韓国のカードも、口座もなしで韓国を旅する。",
+      "hero.lede": "旅行者が必ずぶつかる5つの壁——通信、支払い、地図、予約、緊急時の対応——を、現地の人や経験者が使う具体的手順で一つずつ解決します。",
+      "hero.cta1": "5つの解決策へ",
+      "hero.cta2": "緊急連絡先",
+      "hero.fact1": "観光通訳案内・24時間",
+      "hero.fact2": "警察 / 消防・救急",
+      "hero.fact3": "カード優先・現金は予備",
+      "problems.eyebrow": "まずはここから",
+      "problems.title": "5つの悩み、5つの解決策",
+      "problems.sub": "カードをタップして、要点と必要なアプリ・ルール・料金を確認。",
+      "problems.p1t": "eSIMと韓国番号なしで乗り切る方法",
+      "problems.p1d": "到着直後からネットにつながり、韓国番号を求めてくる地元サイトを避けるコツ。",
+      "problems.p2t": "支払いと免税（タックスリファンド）",
+      "problems.p2d": "WOWPASS、地下鉄券売機での海外カード、そして付加価値税を取り戻す手順。",
+      "problems.p3t": "地図と移動",
+      "problems.p3d": "韓国でGoogleマップが頼りにならない理由と、仁川空港から最速で市内へ出る方法。",
+      "problems.p4t": "予約とKビューティー・体験",
+      "problems.p4d": "韓国番号なしで美容室・韓服・写真館・チケットを予約する方法。",
+      "problems.p5t": "宿泊と緊急連絡先",
+      "problems.p5d": "外国人に優しいホテルの選び方と、すぐ使える電話番号。",
+      "cta.ad": "アフィリエイトリンク・紹介料が発生する場合があります",
+
+      "esim.eyebrow": "01・通信",
+      "esim.title": "eSIMと、韓国番号なしで乗り切る方法",
+      "esim.sub": "旅行で韓国番号が必要な場面はほとんどありません。ただし到着直後からデータ通信は必要です。",
+      "esim.ansLabel": "ひとことで",
+      "esim.ans": "出発前にデータ専用の旅行用eSIMを買い、自宅のWi-Fiで設定しておきましょう。銀行の認証SMS用に自国のSIMは残します。韓国番号を求められる地元の予約は、海外向け予約サイト、ホテルのフロント、または24時間通訳案内の1330を利用します。",
+      "esim.h1": "出発前の5分チェック",
+      "esim.step1": "スマホがSIMロック解除済みでeSIM対応か確認（設定 → モバイル通信／SIM → eSIMを追加）。",
+      "esim.step2": "韓国データ専用eSIMを購入し、自宅のWi-Fiにつないでいるうちにインストール（インストールにはネット接続が必要）。",
+      "esim.step3": "着陸後、旅行用eSIMとデータローミングをオンにし、自国のSIMのデータローミングはオフに。",
+      "esim.step4": "銀行のワンタイムSMSを受け取れるよう、自国のSIM（または2枚目の物理SIM）は残しておく。",
+      "esim.step5": "着陸前にダウンロード：Naver Map（ネイバーマップ）、KakaoMap、Papago（翻訳）、予約バウチャーのスクリーンショット。",
+      "esim.h2": "韓国番号を聞かれたときの対処",
+      "esim.th1": "場面",
+      "esim.th2": "代わりの方法",
+      "esim.r1a": "人気店の順番待ち・地元アプリ・フードデリバリー",
+      "esim.r1b": "ホテルのフロントに電話・注文を頼む。または直接訪問、海外向け予約サイトを使う。",
+      "esim.r2a": "コンサート・観光施設のチケット",
+      "esim.r2b": "海外向けチケットサイト（Interpark Global、Ticketlink Global）かKlook／Creatripを使う。",
+      "esim.r3a": "タクシーを呼ぶ",
+      "esim.r3b": "Kakao T（自国の番号で登録可）、Uber、またはタクシー乗り場を利用。",
+      "esim.r4a": "美容室・クリニック・スタジオに電話する",
+      "esim.r4b": "InstagramのDMかメールで連絡。または1330に電話し、通訳に予約電話を代わってもらう。",
+      "esim.r5a": "ネットショッピング・宅配",
+      "esim.r5b": "韓国の本人確認がないとほぼ使えないので、店舗で買う。",
+      "esim.r6a": "支払い",
+      "esim.r6b": "Visa／MastercardかWOWPASSでOK。韓国の銀行口座は不要。",
+      "esim.tipLabel": "ヒント",
+      "esim.tip": "空港・カフェ・地下鉄駅では公共Wi-Fiが使えますが、駅の奥やバスの中では弱いことも。データeSIMがあれば、地図と翻訳がどこでも使えます。",
+      "esim.ctaTitle": "着いた瞬間からつながる",
+      "esim.ctaText": "到着後すぐ有効になる韓国データeSIMを比較。韓国番号も店舗訪問も不要。",
+      "esim.ctaBtn": "eSIMプランを比較 →",
+
+      "pay.eyebrow": "02・お金",
+      "pay.title": "支払いと免税",
+      "pay.sub": "韓国はカード社会。海外カード1枚＋WOWPASS（外国人向けプリペイドカード）＋少しの現金でほぼ困りません。",
+      "pay.ansLabel": "ひとことで",
+      "pay.ans": "普段使いはVisa／Mastercardの海外カード、店舗と交通にはWOWPASS、そして買い物の日はパスポートを持って10%の付加価値税還付を受けましょう。",
+      "pay.h1": "カードと現金",
+      "pay.p1": "Visa・Mastercardは小さなカフェやタクシーを含めほぼどこで使えます。American Expressは少なめ。ICチップを差すか暗証番号を入れるのが基本で、タッチ決済は増えていますが万能ではありません。韓国カードか現金のみの小さな店もあるので、3万〜5万ウォンは現金を。コンビニや空港のATMは海外カードに対応しています。",
+      "pay.h2": "WOWPASS — 旅行者向けプリペイドカード",
+      "pay.wow1": "対象と場所：外国パスポート所持者のみ（1パスポート1枚）。仁川空港第1・2ターミナル、金浦空港、主要地下鉄駅（ソウル駅、弘大入口、明洞など）、ホテル、CUのキオスクで発行。アプリのキオスクマップで確認を。",
+      "pay.wow2": "発行方法：キオスクでパスポートをスキャンし、発行手数料（約5,000〜6,000ウォン、画面で確認）を払ってカードを受け取ります。空港受け取りパッケージの事前予約も可能。",
+      "pay.wow3": "チャージ：キオスクで外貨紙幣（16通貨）を入れられます（公式FAQでは両替手数料なし）。アプリから海外カードでのチャージも可能。上限は1回100万ウォン、1日200万ウォン、1週間1,000万ウォン。",
+      "pay.wow4": "残高は2つに分かれています：①店舗決済残高——レジでICチップを差して支払い。オフライン専用でネット決済は不可。②T-money交通残高——地下鉄・バス・タクシー・コンビニでタッチ。交通残高は別途チャージが必要（駅やコンビニで現金、またはWOWPASSアプリのNFCで移行）。",
+      "pay.wow5": "帰国前に残高を出金：店舗決済残高はWOWPASSキオスクでウォン現金として引き出せます（仁川空港の機械では不可、1回最大10万ウォン、手数料1,000ウォン）。",
+      "pay.wow6": "紛失したらアプリで一時停止。店舗決済残高は再発行カードに引き継げますが、T-money残高は戻りません。交通残高は小分けにチャージしましょう。",
+      "pay.h3": "ソウル地下鉄 — 券売機で海外カードが使えるように",
+      "pay.subway1": "2026年3月17日から、ソウル交通公社1〜8号線の全273駅（新券売機440台）で、海外発行のVisa／Mastercardなどのクレジット・デビットカードと韓国のモバイル決済が使えるようになりました。海外カードでの購入には平均3.7%のサービス利用料がかかります。",
+      "pay.s1": "券売機で1回券を買う、または気候同行カードの短期券を買ってチャージ——現金や両替所を探す必要はありません。",
+      "pay.s2": "気候同行カード短期券（ソウル地下鉄・ソウル市内バス乗り放題）：1日5,000／2日8,000／3日10,000／5日15,000／7日20,000ウォン（実物カードは3,000ウォン別途）。チャージした日から有効で、最終日の終電まで使えます。",
+      "pay.s3": "対象：ソウル地域の地下鉄とソウル市免許の市内・村バス。ソウル圏の駅から空港鉄道（AREX）に乗って仁川空港第1・2ターミナルで降りることはできますが、空港駅からこのカードでは乗れません。対象外：新盆唐線、GTX、広域・空港バス、タルンイ（レンタル自転車）。",
+      "pay.s4": "T-moneyカード（コンビニで2,500〜4,000ウォン）は現金でチャージし、全国の地下鉄・バス・タクシーで使えます。長く使えます。",
+      "pay.h4": "免税（タックスリファンド）——30秒でわかる要点",
+      "pay.tax1": "「Tax Free」ロゴのある店へ。1回1万5,000ウォン以上の購入が対象で、3か月以内に国外へ持ち出す必要があります。飲食・宿泊・サービス、免税店での購入は対象外。",
+      "pay.tax2": "買い物の日はパスポートの実物を忘れずに——還付伝票の発行に使います。",
+      "pay.tax3": "店内で即時還付：1回の購入が100万ウォン未満で、旅行中の即時還付の合計が500万ウォン以下なら、レジで税額を差し引いて支払います。",
+      "pay.tax4": "空港での還付：店で還付伝票を受け取り、出発当日、荷物を預ける前に税関のキオスクか窓口でパスポートと伝票をスキャン（税関が商品を確認することがあります）。入国審査後、還付カウンターで現金またはカードで受け取ります。",
+      "pay.tax5": "戻ってくるのは価格に含まれる約9%の付加価値税の一部で、10%全額ではありません。例：10万ウォンの買い物で通常約7,000ウォン。",
+      "pay.tipLabel": "ヒント",
+      "pay.tip": "還付伝票はレシートと別に保管。税関が見るのは伝票です。空港還付を使う場合、税関チェックの前に商品を預け荷物に入れないでください。",
+      "pay.ctaTitle": "交通パスは出発前に準備",
+      "pay.ctaText": "韓国の交通パス、空港送迎、トラベルカードをまとめて比較。",
+      "pay.ctaBtn": "交通パスを見る →",
+
+      "maps.eyebrow": "03・地図と交通",
+      "maps.title": "地図と移動",
+      "maps.sub": "入れるべきアプリ2つ、住所のコツ、そして仁川空港からの最速ルート。",
+      "maps.ansLabel": "ひとことで",
+      "maps.ans": "韓国国内の徒歩・車のルート検索をGoogleマップに頼らないこと。Naver Map（英語／日本語／中国語対応）とKakaoMapを入れ、タクシーはKakao Tを使いましょう。",
+      "maps.h1": "Googleマップが韓国で不便な理由と、代わりに使うアプリ",
+      "maps.p1": "韓国では高精度地図データを国外に持ち出せなかったため、Googleマップはナビ機能（徒歩・車のルート案内）が限定的でした。2026年2月に政府が条件付きで輸出を許可し、Googleは同年8月から条件の履行を始めたため、ルート案内が徐々に使えるようになる可能性があります。それでも日常的に現地の人や旅行者が使うのはNaver MapとKakaoMapです。",
+      "maps.app1": "Naver Map — 総合力で一番。設定で言語を英語・日本語・中国語に切替可。徒歩・地下鉄・バスのルート、到着時刻、乗換出口まで正確。場所の保存と共有も便利。",
+      "maps.app2": "KakaoMap — 韓国語／英語のUI。現地の口コミと評価に強い。タクシーアプリKakao Tと併用。",
+      "maps.app3": "Googleマップ — 店名の英語表記や営業時間を調べるのには便利。見つけたら韓国語の店名をNaver Mapに貼り付けて検索。",
+      "maps.tipLabel": "住所のコツ",
+      "maps.tip": "レストランやスタジオは英語名がないことが多いです。韓国語の店名と住所をスクリーンショットし、タクシーの運転手に見せる。Naver Mapで英語検索で出ないときは韓国語で検索。仁川空港の到着ロビーでは地下鉄・AREXの案内表示（4か国語）を探しましょう。",
+      "maps.h2": "仁川空港（ICN）→ ソウル",
+      "maps.th1": "交通手段",
+      "maps.th2": "所要時間",
+      "maps.th3": "運賃（大人・片道）",
+      "maps.th4": "ポイント",
+      "maps.row1a": "AREX 一般列車（通勤型）",
+      "maps.row1b": "59〜66分",
+      "maps.row1c": "4,750ウォン（T1）・5,350ウォン（T2）",
+      "maps.row1d": "T-money／WOWPASS／気候同行カード対応。ソウル駅発は約05:20〜23:40、5〜10分間隔。",
+      "maps.row2a": "AREX 直通列車（特急）",
+      "maps.row2b": "43分（T1）・51分（T2）",
+      "maps.row2c": "13,000ウォン",
+      "maps.row2d": "無停車・指定席・別途乗車券（T-money不可）。2026年10月から1日56本。ソウル駅の都心空港ターミナルも利用可。",
+      "maps.row3a": "空港リムジンバス",
+      "maps.row3b": "60〜90分",
+      "maps.row3c": "約15,000〜18,000ウォン",
+      "maps.row3d": "AREX沿線から離れたホテルに便利。出口付近の券売機か窓口で購入。",
+      "maps.row4a": "タクシー",
+      "maps.row4b": "50〜80分",
+      "maps.row4c": "メーター制（ソウル基本料金4,800ウォン）＋有料道路",
+      "maps.row4d": "Kakao TかUber、または公式タクシー乗り場。夜間は割増。",
+      "maps.h3": "市内の移動",
+      "maps.c1": "地下鉄が最速で、T-moneyなら1回1,550ウォン（10km以内）。案内表示とアナウンスは韓国語・英語・中国語・日本語。",
+      "maps.c2": "バスも同じT-moneyで乗車可。1日3回以上乗るなら気候同行カード短期券がお得。",
+      "maps.c3": "タクシーはメーター制でカード可。言葉の心配がないKakao T（英語）かUberが便利。",
+      "maps.c4": "徒歩ルートはNaver Mapが一番。建物の住所は韓国語のみのことも多いです。",
+      "maps.ctaTitle": "空港送迎・AREXチケットを予約",
+      "maps.ctaText": "AREX、専用送迎、空港バスを事前予約して窓口の列を回避。",
+      "maps.ctaBtn": "空港送迎を見る →",
+
+      "book.eyebrow": "04・予約",
+      "book.title": "予約とKビューティー・体験",
+      "book.sub": "地元サイトが韓国番号を求めてくるなかで、美容室・韓服・写真館・コンサート・ツアーを予約する方法。",
+      "book.ansLabel": "ひとことで",
+      "book.ans": "メールアドレスと海外カードで登録でき、英語のバウチャーが届くグローバル予約サイト（Creatrip、Klook、Trip.com）を使う。個人店はInstagramのDMか、ホテルのフロントに電話を頼む。または無料の通訳案内1330を利用。",
+      "book.h1": "「韓国番号の壁」を越える5つの方法",
+      "book.w1": "グローバル予約サイト — Creatrip（Kビューティー・美容室・韓服・写真館）、Klook（アクティビティ・チケット・eSIM）、Trip.com（ホテル・航空券・ツアー）：メールで登録、海外カードで決済、バウチャーを見せるだけ。",
+      "book.w2": "直接メッセージ — 多くの美容室やスタジオはInstagramかメールで返信してくれます。英語で書き、翻訳アプリを併用。",
+      "book.w3": "ホテルのフロント — 電話で日時を確認してもらう。レストラン、タクシー、美容室のどれにも使えます。",
+      "book.w4": "1330に電話 — 24時間の韓国観光通訳案内（英語・日本語・中国語）が無料で通訳し、店舗との電話を手伝ってくれます。",
+      "book.w5": "直接訪問 — 平日の午前中から昼過ぎが美容室・スタジオの空いている時間。Naver Mapで当日予約できる場合も。",
+      "book.h2": "人気の予約と注意点",
+      "book.b1": "ヘア・パーソナルカラー・メイク・ネイル・写真館 — 多くはオンラインで予約金（10,000〜50,000ウォン程度）を払い、残りは店舗で支払い。5〜10分前に到着を。",
+      "book.b2": "韓服・制服レンタル — 午前の枠を予約すると選択肢が多い。景福宮や益善洞周辺は特に。",
+      "book.b3": "K-POPコンサート・大型イベント — 海外向けチケットサイト（Interpark Global、Ticketlink Global）を使う。地元サイトは韓国の本人確認か電話番号が必要。",
+      "book.b4": "テーマパーク・DMZツアー・料理教室・K-POPダンス — 1〜2週間前にKlookかCreatripで予約。バウチャーはQRコードが多い。",
+      "book.b5": "レストランの順番待ち — 人気店は順番待ちアプリを使うことが多く、先着順の店も。開店時間に行く、ホテルから電話してもらう、平日ランチを狙う。",
+      "book.tipLabel": "ヒント",
+      "book.tip": "予約金は通常、予約の24〜72時間前を切ると返金不可になります。支払い前にキャンセル規定を確認し、電波がないときのためにバウチャーをスクリーンショットで保存。",
+      "book.ctaTitle": "Kビューティー・韓服・写真館・体験を予約",
+      "book.ctaText": "海外カードとメール登録に対応した美容室、レンタル、写真館、アクティビティを比較。",
+      "book.ctaBtn": "体験を探す →",
+
+      "stay.eyebrow": "05・宿泊と安全",
+      "stay.title": "宿泊と緊急連絡先",
+      "stay.sub": "外国人に優しいホテルの選び方と、困ったときにほぼ解決できる5つの番号。",
+      "stay.ansLabel": "ひとことで",
+      "stay.ans": "外国パスポートを受け入れ、英語対応のフロントがあるホテルを選ぶ（グローバル予約サイトなら簡単）。到着前に1330・112・119をスマホに保存しておきましょう。",
+      "stay.h1": "ホテルの選び方と予約",
+      "stay.s1": "グローバルOTA（Trip.comなど）で予約——英語の確認メール、韓国番号不要、バウチャーをオフライン保存できる。",
+      "stay.s2": "電話やタクシーの手配を頼みたいなら「外国人歓迎」「英語対応スタッフあり」の記載を確認。ゲストハウスはメールのコードでセルフチェックインの場合も。",
+      "stay.s3": "一般的にチェックイン15:00、チェックアウト11:00。多くのホテルが前後で無料荷物預かりに対応。",
+      "stay.s4": "使う地下鉄路線の近くを選ぶ——明洞・鐘路（初めて）、弘大（若者・カフェ）、ソウル駅（AREX直通）、江南（ショッピング）。",
+      "stay.s5": "合計金額を確認：10%の付加価値税は通常込み。チェックイン時にカードの保証金（返金可）を取るホテルもあります。",
+      "stay.h2": "緊急・相談窓口",
+      "stay.th1": "窓口",
+      "stay.th2": "番号",
+      "stay.th3": "内容",
+      "stay.e1a": "警察",
+      "stay.e1c": "24時間・無料。盗難、紛失、安全。",
+      "stay.e2a": "消防・救急",
+      "stay.e2c": "24時間・無料。救急・火災。",
+      "stay.e3a": "観光通訳案内電話",
+      "stay.e3c": "韓国語・英語・日本語・中国語は24時間、その他の言語は08:00〜19:00。無料の通訳、観光案内、苦情、警察・119への取次ぎ。海外からは+82-2-1330。",
+      "stay.e4a": "外国人総合案内センター",
+      "stay.e4c": "09:00〜22:00（韓国語・英語・中国語）、その他の言語は09:00〜18:00。ビザ、滞在、登録証紛失。",
+      "stay.e5a": "ソウル市ダサンコールセンター",
+      "stay.e5c": "韓国語は24時間、外国語（英語・中国語・日本語・ベトナム語・モンゴル語）は平日09:00〜18:00。ソウル市の行政サービス、公共交通の案内・苦情。",
+      "stay.e6a": "自国の大使館・領事館",
+      "stay.e6b": "保存しておく",
+      "stay.e6c": "パスポート紛失：警察届（112）→大使館へ。",
+      "stay.tipLabel": "トラブル時の動き",
+      "stay.tip": "パスポート紛失 → 警察届（112）＋大使館。体調不良 → 119、通訳は1330。タクシー・料金トラブル → 1330。パスポートの写真と保険情報はメールに保存しておきましょう。",
+      "stay.ctaTitle": "外国人の宿泊を受け入れるホテルを探す",
+      "stay.ctaText": "英語対応の予約と無料キャンセルがあるホテル・ゲストハウスを比較。",
+      "stay.ctaBtn": "ホテルを検索 →",
+
+      "footer.discTitle": "アフィリエイト開示",
+      "footer.disc": "このページにはアフィリエイトリンクが含まれています。リンク経由で予約・購入された場合、お客様の追加負担なしで当方に紹介料が入ることがあります（価格は変わりません）。旅行者に本当に役立つと考えるサービスのみ紹介しています。登録不要の無料ガイドです。",
+      "footer.sourcesTitle": "公式リンク",
+      "footer.aboutTitle": "このガイドについて",
+      "footer.checked": "料金・時刻表・ルールは2026年12月時点の確認です。変更されることがあるため、支払い前に公式情報で確認してください。",
+      "footer.tagline": "無料ガイド・登録不要・2026年12月確認",
+      "footer.tagline2": "KOREA CHEAT SHEET · EN / 日本語 / 中文",
+      "footer.top": "ページ上部へ ↑",
+      "footer.src1": "VisitKorea — 1330 観光通訳案内",
+      "footer.src2": "ソウル市 — 気候同行カード短期券",
+      "footer.src3": "ソウル市 — 地下鉄券売機の海外カード対応",
+      "footer.src4": "AREX — 空港鉄道 運賃・時刻表",
+      "footer.src5": "WOWPASS — 利用ガイド",
+      "footer.src6": "ソウル市 — 免税（タックスリファンド）案内",
+      "footer.src7": "Naver Map",
+      "footer.src8": "KakaoMap",
+
+      "meta.title": "韓国旅チートシート — 無料実践ガイド（EN / 日本語 / 中文）",
+      "meta.desc": "韓国旅行者のための無料実践ガイド：韓国番号なしのeSIM、支払いと免税、地図とAREX、予約とKビューティー、宿泊と緊急連絡先。"
+    },
+
+    zh: {
+      "a11y.skip": "跳到正文",
+      "brand.name": "韩国旅行通关手册",
+      "disc.title": "联盟推广披露",
+      "disc.body": "本页面包含联盟推广链接。如果您通过链接预订或购买，我们可能获得少量佣金，您无需支付任何额外费用（价格不变）。我们只推荐对游客真正有用的服务。本指南免费，无需注册。",
+      "hero.kicker": "免费实用指南 · 2026年12月核实",
+      "hero.title": "没有韩国手机号、韩国银行卡和本地账户，也能畅游韩国。",
+      "hero.lede": "每位游客都会遇到的五个难题——上网、支付、地图、预订和紧急求助——每一步都给出本地人和老手实际在用的具体办法。",
+      "hero.cta1": "查看五个解决办法",
+      "hero.cta2": "紧急电话",
+      "hero.fact1": "旅游热线 · 24小时",
+      "hero.fact2": "警察 / 消防·急救",
+      "hero.fact3": "刷卡为主 · 现金备用",
+      "problems.eyebrow": "从这里开始",
+      "problems.title": "五个难题，五个解决办法",
+      "problems.sub": "点开卡片看要点，以及具体要用的 App、规则和价格。",
+      "problems.p1t": "eSIM 与没有韩国手机号怎么过",
+      "problems.p1d": "落地就能上网，并绕开那些非要韩国手机号的本地网站。",
+      "problems.p2t": "支付与退税",
+      "problems.p2d": "WOWPASS、地铁售票机刷境外卡，以及如何真正拿回增值税。",
+      "problems.p3t": "地图与出行",
+      "problems.p3d": "为什么在韩国 Google 地图不够用，以及从仁川机场进城最快的方法。",
+      "problems.p4t": "预订与韩式美容体验",
+      "problems.p4d": "没有韩国手机号，也能预约美发店、韩服、写真馆和演出票。",
+      "problems.p5t": "住宿与紧急联络",
+      "problems.p5d": "选一家对外国人友好的酒店，并记好关键电话。",
+      "cta.ad": "联盟推广链接 · 我们可能获得佣金",
+
+      "esim.eyebrow": "01 · 上网",
+      "esim.title": "eSIM 与没有韩国手机号怎么过",
+      "esim.sub": "作为游客，几乎用不到韩国手机号；但从落地那一刻起，你确实需要网络。",
+      "esim.ansLabel": "一句话答案",
+      "esim.ans": "出发前买好只含流量的旅游 eSIM，在家连 Wi-Fi 时装好；保留国内 SIM 卡用来收银行短信验证码。遇到必须填韩国手机号的本地预订，就用国际预订平台、酒店前台，或 24 小时翻译热线 1330。",
+      "esim.h1": "出发前 5 分钟检查清单",
+      "esim.step1": "确认手机已解除运营商锁且支持 eSIM（设置 → 蜂窝网络 / 移动服务 → 添加 eSIM）。",
+      "esim.step2": "购买韩国流量 eSIM，并趁在家有 Wi-Fi 时完成安装（安装时需要联网）。",
+      "esim.step3": "落地后开启旅游 eSIM 和数据漫游，同时关闭国内 SIM 卡的数据漫游。",
+      "esim.step4": "保留国内 SIM 卡（或第二张实体卡），用来接收银行的一次性短信验证码。",
+      "esim.step5": "落地前下载：Naver Map、KakaoMap、Papago 翻译，并把所有预订凭证截图保存。",
+      "esim.h2": "遇到要填韩国手机号的情况",
+      "esim.th1": "场景",
+      "esim.th2": "替代办法",
+      "esim.r1a": "餐厅排队、本地 App、外卖",
+      "esim.r1b": "请酒店前台帮你打电话或下单；或直接到店、使用国际预订平台。",
+      "esim.r2a": "演唱会与景点门票",
+      "esim.r2b": "用国际票务网站（Interpark Global、Ticketlink Global）或 Klook / Creatrip。",
+      "esim.r3a": "打车",
+      "esim.r3b": "Kakao T（可用国外号码注册）、Uber，或到出租车候客点。",
+      "esim.r4a": "给美发店、诊所、工作室打电话",
+      "esim.r4b": "用 Instagram 私信或邮件联系；或打 1330 请翻译帮你打电话。",
+      "esim.r5a": "网购与快递",
+      "esim.r5b": "没有韩国实名认证基本用不了——直接在店里买。",
+      "esim.r6a": "付款",
+      "esim.r6b": "Visa / Mastercard 或 WOWPASS——不需要韩国银行账户。",
+      "esim.tipLabel": "小贴士",
+      "esim.tip": "机场、咖啡店和地铁站都有公共 Wi-Fi，但站台深处和公交车上信号较弱。用流量 eSIM，地图和翻译随时都能用。",
+      "esim.ctaTitle": "落地即可上网",
+      "esim.ctaText": "比较落地即生效的韩国流量 eSIM——无需韩国手机号，也无需跑门店。",
+      "esim.ctaBtn": "比较 eSIM 套餐 →",
+
+      "pay.eyebrow": "02 · 支付",
+      "pay.title": "支付与退税",
+      "pay.sub": "韩国是刷卡社会。一张境外卡 + 一张 WOWPASS 预付卡 + 少量现金，几乎够用。",
+      "pay.ansLabel": "一句话答案",
+      "pay.ans": "日常消费用 Visa 或 Mastercard 境外卡，商店和交通用为外国游客设计的 WOWPASS 卡；购物日随身带护照，领取 10% 增值税退税。",
+      "pay.h1": "银行卡与现金",
+      "pay.p1": "Visa 和 Mastercard 几乎处处可用，包括小咖啡馆和出租车；American Express 较少见。以插芯片或芯片 + 密码为主，闪付在增加但还不普及。部分小店只收韩国卡或现金，建议随身带 3 万–5 万韩元现金。便利店和机场的 ATM 可识别境外卡。",
+      "pay.h2": "WOWPASS——游客预付卡",
+      "pay.wow1": "适用对象与地点：仅限持外国护照者（一护照一卡）。可在仁川机场 T1/T2、金浦机场、主要地铁站（首尔站、弘大入口、明洞等）、酒店和 CU 便利店的机器上办理——用 App 里的机器地图查找。",
+      "pay.wow2": "办理方法：在机器上扫描护照，支付开卡费（约 5,000–6,000 韩元，以屏幕显示为准）即可拿到卡片；也可提前预订机场领取套餐。",
+      "pay.wow3": "充值：在机器上可存入外币纸币（16 种货币，官方 FAQ 显示不收兑换手续费）；也可在 App 里用境外卡充值。限额：单次 100 万韩元、每日 200 万韩元、每周 1,000 万韩元。",
+      "pay.wow4": "两个独立余额：① 商店消费余额——在收银台插芯片付款，仅限线下，不能网购；② T-money 交通余额——刷地铁、公交、出租车和便利店。交通余额要单独充值（用现金在地铁站或便利店充，或在 WOWPASS App 里用 NFC 转账）。",
+      "pay.wow5": "离境前取回余额：商店消费余额可在 WOWPASS 机器取现韩元（仁川机场的机器不行；每次最多 10 万韩元，手续费 1,000 韩元）。",
+      "pay.wow6": "卡丢了？在 App 里冻结；商店余额可转到补办的新卡，但 T-money 余额无法找回——交通余额请小额多次充值。",
+      "pay.h3": "首尔地铁——售票机现在支持境外卡",
+      "pay.subway1": "自 2026 年 3 月 17 日起，首尔交通公社 1–8 号线全部 273 个车站（440 台新售票机）支持境外发行的 Visa / Mastercard 信用卡和借记卡，以及韩国本地移动支付。使用境外卡购买平均收取 3.7% 的服务费。",
+      "pay.s1": "在机器上买单程票，或购买并充值气候同行卡短期票——不用找现金，也不用跑换钱所。",
+      "pay.s2": "气候同行卡短期票（首尔地铁 + 首尔市内公交无限乘坐）：1 日 5,000 / 2 日 8,000 / 3 日 10,000 / 5 日 15,000 / 7 日 20,000 韩元（实体卡另付 3,000 韩元）。充值当天起算，有效期到最后一日的末班车。",
+      "pay.s3": "范围：首尔地区地铁 + 首尔牌照市内/社区公交；可从首尔地区车站乘机场铁路（AREX）在仁川机场 T1/T2 下车，但不能凭此卡在机场站上车。不含：新盆唐线、GTX、城际/机场大巴、首尔共享单车。",
+      "pay.s4": "T-money 交通卡（便利店 2,500–4,000 韩元）只能用现金充值，全国地铁、公交、出租车通用，长期有效。",
+      "pay.h4": "退税（VAT）——30 秒版",
+      "pay.tax1": "找有「Tax Free」标志的店。单次消费满 15,000 韩元起，商品须在 3 个月内带出韩国。餐饮、住宿、服务和免税店消费不算。",
+      "pay.tax2": "购物日一定要带护照原件——商家扫描护照后开具退税单。",
+      "pay.tax3": "店内即时退税：单次消费低于 100 万韩元、本次停留期间即时退税总额不超过 500 万韩元时，结账直接扣税。",
+      "pay.tax4": "机场退税：在店里领取退税单；离境当天，在办理托运之前先到海关自助机/柜台扫描护照和退税单（海关可能查验商品）；过了出境审查，到退税柜台领取现金或退到卡上。",
+      "pay.tax5": "退回的是价格中约 9% 增值税的一部分，不是全额 10%：例如消费 10 万韩元，通常退约 7,000 韩元。",
+      "pay.tipLabel": "小贴士",
+      "pay.tip": "退税单要和收据分开保管——海关看的是退税单。用机场退税时，在海关检查前不要把商品放进托运行李。",
+      "pay.ctaTitle": "出发前先把交通票搞定",
+      "pay.ctaText": "一站式比较韩国交通卡、机场接送和旅行卡。",
+      "pay.ctaBtn": "查看交通票 →",
+
+      "maps.eyebrow": "03 · 地图与交通",
+      "maps.title": "地图与出行",
+      "maps.sub": "两个必备 App、一个地址技巧，以及从仁川机场进城最快的路线。",
+      "maps.ansLabel": "一句话答案",
+      "maps.ans": "在韩国步行或开车导航别靠 Google 地图。装好 Naver Map（支持英语/日语/中文）和 KakaoMap，打车用 Kakao T。",
+      "maps.h1": "为什么 Google 地图在韩国不好用，该用什么",
+      "maps.p1": "由于高精度地图数据无法出境，Google 地图在韩国长期只提供有限导航（没有步行和驾车路线）。2026 年 2 月政府有条件批准出境，Google 从 2026 年 8 月起开始落实条件，导航功能可能会逐步出现——但本地人和游客日常真正用的仍是 Naver Map 和 KakaoMap。",
+      "maps.app1": "Naver Map——综合最好用。可在设置里切换英语、日语、中文。步行、地铁、公交路线准确，有到达时间和换乘出口；可收藏和分享地点。",
+      "maps.app2": "KakaoMap——韩语/英语界面。本地评价和评分很强；配合 Kakao T 打车 App 使用。",
+      "maps.app3": "Google 地图——查店铺英文名和营业时间仍方便，找到后把韩文店名复制到 Naver Map 搜索。",
+      "maps.tipLabel": "地址技巧",
+      "maps.tip": "很多餐厅和工作室没有英文名。把韩文店名和地址截图给出租车司机看；在 Naver Map 用英文搜不到时改用韩文搜。仁川机场到达层找地铁和 AREX 的指示牌，都是四种语言。",
+      "maps.h2": "仁川机场（ICN）→ 首尔",
+      "maps.th1": "方式",
+      "maps.th2": "时间",
+      "maps.th3": "票价（成人单程）",
+      "maps.th4": "要点",
+      "maps.row1a": "AREX 普通列车（通勤型）",
+      "maps.row1b": "59–66 分钟",
+      "maps.row1c": "4,750 韩元（T1）· 5,350 韩元（T2）",
+      "maps.row1d": "可用 T-money / WOWPASS / 气候同行卡；首尔站约 05:20–23:40，每 5–10 分钟一班。",
+      "maps.row2a": "AREX 直达列车（特快）",
+      "maps.row2b": "43 分钟（T1）· 51 分钟（T2）",
+      "maps.row2c": "13,000 韩元",
+      "maps.row2d": "直达、对号入座、需单独购票（不能用 T-money）；2026 年 10 月起每天 56 班；可在首尔站城市航站楼办理值机。",
+      "maps.row3a": "机场大巴",
+      "maps.row3b": "60–90 分钟",
+      "maps.row3c": "约 15,000–18,000 韩元",
+      "maps.row3d": "适合离 AREX 沿线较远的酒店；在出口旁的售票机或柜台买票。",
+      "maps.row4a": "出租车",
+      "maps.row4b": "50–80 分钟",
+      "maps.row4c": "打表（首尔起步价 4,800 韩元）+ 过路费",
+      "maps.row4d": "用 Kakao T 或 Uber，或到正规出租车候客点；夜间加收。",
+      "maps.h3": "市内出行",
+      "maps.c1": "地铁最快，用 T-money 每程 1,550 韩元（10 公里以内）；站内标识和报站为韩、英、中、日四种语言。",
+      "maps.c2": "公交同样刷 T-money；每天坐 3 次以上，买气候同行卡短期票最划算。",
+      "maps.c3": "出租车打表且可刷卡；用 Kakao T（英语）或 Uber 可以避免语言问题。",
+      "maps.c4": "步行路线用 Naver Map 最准；很多建筑地址只有韩文。",
+      "maps.ctaTitle": "预订机场接送或 AREX 车票",
+      "maps.ctaText": "提前预订 AREX 车票、专车接送或机场大巴，免去柜台排队。",
+      "maps.ctaBtn": "查看机场交通 →",
+
+      "book.eyebrow": "04 · 预订",
+      "book.title": "预订与韩式美容 / 体验",
+      "book.sub": "本地网站都要韩国手机号时，怎么预约美发店、韩服、写真馆、演唱会和一日游。",
+      "book.ansLabel": "一句话答案",
+      "book.ans": "用国际平台（Creatrip、Klook、Trip.com）预订——用邮箱注册、境外卡付款、出示英文凭证即可。独立小店就发 Instagram 私信，或请酒店帮你打电话，也可以用免费翻译热线 1330。",
+      "book.h1": "绕过「韩国手机号墙」的 5 个办法",
+      "book.w1": "国际预订平台——Creatrip（韩式美容、美发、韩服、写真馆）、Klook（体验、门票、eSIM）、Trip.com（酒店、机票、一日游）：邮箱注册、境外卡付款、出示凭证。",
+      "book.w2": "直接私信——多数美发店和工作室会在 Instagram 或邮件回复；用英文写，配合翻译 App。",
+      "book.w3": "酒店前台——请他们帮你打电话确认时间，餐厅、出租车、美发店都适用。",
+      "book.w4": "打 1330——24 小时韩国旅游翻译热线提供免费口译（英语、日语、中文），可以帮你和店家通话。",
+      "book.w5": "直接到店——工作日早上到午后是美发店和工作室最空的时候；Naver Map 上能当天预约就直接约。",
+      "book.h2": "热门预订与注意事项",
+      "book.b1": "美发、个人色彩、化妆、美甲、写真馆——多数线上收定金（约 10,000–50,000 韩元），余款到店付；提前 5–10 分钟到。",
+      "book.b2": "韩服和校服租赁——预约上午时段选择最多，景福宫和益善洞一带尤其如此。",
+      "book.b3": "K-pop 演唱会和大活动——用国际票务网站（Interpark Global、Ticketlink Global）；本地网站需要韩国实名或手机号。",
+      "book.b4": "主题乐园、DMZ 一日游、料理课、K-pop 舞蹈——提前 1–2 周在 Klook 或 Creatrip 预订；凭证多为二维码。",
+      "book.b5": "餐厅排队——不少热门店用排号 App，也有先到先得。可开门时去、请酒店打电话，或选工作日午餐。",
+      "book.tipLabel": "小贴士",
+      "book.tip": "定金在预约前 24–72 小时内通常不退。付款前看清取消政策，并把凭证截图保存，以防没信号。",
+      "book.ctaTitle": "预订韩式美容、韩服、写真馆与体验",
+      "book.ctaText": "比较支持境外卡和邮箱注册的美发店、租赁店、写真馆和活动。",
+      "book.ctaBtn": "浏览体验 →",
+
+      "stay.eyebrow": "05 · 住宿与安全",
+      "stay.title": "住宿与紧急联络",
+      "stay.sub": "选一家对外国人友好的酒店，并记住五个几乎能解决所有问题的号码。",
+      "stay.ansLabel": "一句话答案",
+      "stay.ans": "选接受外国护照、前台能用英语沟通的酒店（用国际预订平台最方便）。到达前把 1330、112、119 存进手机。",
+      "stay.h1": "选酒店与预订",
+      "stay.s1": "用国际 OTA（Trip.com 等）预订——英文确认单、不需要韩国手机号，凭证可以离线保存。",
+      "stay.s2": "想请人帮忙打电话或叫车，就确认酒店写着「欢迎外国客人」「有英语员工」；民宿可能是邮件发密码的自助入住。",
+      "stay.s3": "通常 15:00 入住、11:00 退房；多数酒店入住前和退房后都可免费寄存行李。",
+      "stay.s4": "选在你常坐的地铁线附近——明洞/钟路（第一次来）、弘大（年轻人和咖啡店）、首尔站（AREX 直达）、江南（购物）。",
+      "stay.s5": "确认总价：10% 增值税通常已含；部分酒店入住时会刷一笔可退的押金。",
+      "stay.h2": "紧急与求助电话",
+      "stay.th1": "部门",
+      "stay.th2": "号码",
+      "stay.th3": "用途",
+      "stay.e1a": "警察",
+      "stay.e1c": "24 小时免费。失窃、遗失、安全。",
+      "stay.e2a": "消防与急救",
+      "stay.e2c": "24 小时免费。急救和火警。",
+      "stay.e3a": "韩国旅游热线",
+      "stay.e3c": "韩、英、日、中 24 小时；其他语言 08:00–19:00。免费口译、旅游咨询、投诉，并可转接警察或 119。境外拨打 +82-2-1330。",
+      "stay.e4a": "外国人综合咨询中心",
+      "stay.e4c": "09:00–22:00（韩、英、中），其他语言 09:00–18:00。签证、居留、登记证遗失。",
+      "stay.e5a": "首尔茶山呼叫中心",
+      "stay.e5c": "韩语 24 小时；外语（英、中、日、越、蒙）工作日 09:00–18:00。首尔市政服务、公共交通咨询与投诉。",
+      "stay.e6a": "所在国大使馆 / 领事馆",
+      "stay.e6b": "存进手机",
+      "stay.e6c": "护照丢了：先报警（112），再联系使领馆。",
+      "stay.tipLabel": "出问题时怎么办",
+      "stay.tip": "护照丢失 → 报警（112）+ 使领馆。身体不适 → 119，需要翻译打 1330。出租车或价格纠纷 → 1330。把护照照片和保险信息存在邮箱里。",
+      "stay.ctaTitle": "找一家接待外国客人的酒店",
+      "stay.ctaText": "比较支持英语预订和免费取消的酒店与民宿。",
+      "stay.ctaBtn": "搜索酒店 →",
+
+      "footer.discTitle": "联盟推广披露",
+      "footer.disc": "本页面包含联盟推广链接。如果您通过链接预订或购买，我们可能获得少量佣金，您无需支付任何额外费用（价格不变）。我们只推荐对游客真正有用的服务。本指南免费，无需注册。",
+      "footer.sourcesTitle": "官方链接",
+      "footer.aboutTitle": "关于本指南",
+      "footer.checked": "价格、时刻和规则于 2026 年 12 月核实。信息可能变动——付款前请以官方信息为准。",
+      "footer.tagline": "免费指南 · 无需注册 · 2026 年 12 月核实",
+      "footer.tagline2": "KOREA CHEAT SHEET · EN / 日本語 / 中文",
+      "footer.top": "回到顶部 ↑",
+      "footer.src1": "VisitKorea — 1330 旅游热线",
+      "footer.src2": "首尔市 — 气候同行卡短期票",
+      "footer.src3": "首尔市 — 地铁售票机支持境外卡",
+      "footer.src4": "AREX — 机场铁路票价与时刻表",
+      "footer.src5": "WOWPASS — 使用指南",
+      "footer.src6": "首尔市 — 退税指南",
+      "footer.src7": "Naver Map",
+      "footer.src8": "KakaoMap",
+
+      "meta.title": "韩国旅行通关手册 — 免费实用指南（EN / 日本語 / 中文）",
+      "meta.desc": "韩国旅行者免费实用指南：没有韩国手机号如何用 eSIM、支付与退税、地图与 AREX、预订与韩式美容、住宿与紧急电话。"
+    }
+  };
+
+  var LANGS = ["en", "ja", "zh"];
+  var HTML_LANG = { en: "en", ja: "ja", zh: "zh-CN" };
+
+  function detectLang() {
+    try {
+      var saved = window.localStorage.getItem("koreaGuideLang");
+      if (saved && LANGS.indexOf(saved) !== -1) return saved;
+    } catch (e) {}
+    var nav = (navigator.language || "en").toLowerCase();
+    if (nav.indexOf("ja") === 0) return "ja";
+    if (nav.indexOf("zh") === 0) return "zh";
+    return "en";
+  }
+
+  function applyLang(lang) {
+    if (LANGS.indexOf(lang) === -1) lang = "en";
+    var dict = I18N[lang] || I18N.en;
+
+    document.documentElement.lang = HTML_LANG[lang];
+    document.documentElement.setAttribute("data-lang", lang);
+
+    var nodes = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodes.length; i++) {
+      var key = nodes[i].getAttribute("data-i18n");
+      var val = dict[key];
+      if (val === undefined) val = I18N.en[key];
+      if (val !== undefined) nodes[i].textContent = val;
+    }
+
+    if (dict["meta.title"]) document.title = dict["meta.title"];
+    var metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && dict["meta.desc"]) metaDesc.setAttribute("content", dict["meta.desc"]);
+
+    var btns = document.querySelectorAll("[data-lang-btn]");
+    for (var j = 0; j < btns.length; j++) {
+      var isOn = btns[j].getAttribute("data-lang-btn") === lang;
+      btns[j].setAttribute("aria-pressed", isOn ? "true" : "false");
+    }
+
+    try { window.localStorage.setItem("koreaGuideLang", lang); } catch (e) {}
+  }
+
+  var buttons = document.querySelectorAll("[data-lang-btn]");
+  for (var k = 0; k < buttons.length; k++) {
+    buttons[k].addEventListener("click", function (ev) {
+      applyLang(ev.currentTarget.getAttribute("data-lang-btn"));
+    });
+  }
+
+  applyLang(detectLang());
+})();
+</script>
+</body>
+</html>
